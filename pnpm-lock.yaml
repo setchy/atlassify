@@ -271,8 +271,8 @@ importers:
         specifier: 13.4.3
         version: 13.4.3(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/textfield':
-        specifier: 10.3.1
-        version: 10.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
+        specifier: 11.0.1
+        version: 11.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/toggle':
         specifier: 17.3.6
         version: 17.3.6(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
@@ -698,8 +698,8 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.2.0
 
-  '@atlaskit/textfield@10.3.1':
-    resolution: {integrity: sha512-AON9SMAin2l4Ep2t9S/AUxWgWDuH3kfYxiPXiNhiYsZBcpaB7V2QtzuK5ntnt8ZXMeGya437q8ala65WnfSE1A==}
+  '@atlaskit/textfield@11.0.1':
+    resolution: {integrity: sha512-r3n6zmOWo21HL/XgVusJFEE8d4wz+bi2CO4oWEqijDcwNwgq21/b0SacEaRQdUQ+slm9AvRvcqbb3bxT73xboQ==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
@@ -6608,14 +6608,14 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/textfield@10.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)':
+  '@atlaskit/textfield@11.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
-      '@atlaskit/tokens': 20.12.0(react@19.3.1)(supports-color@10.2.2)
+      '@atlaskit/tokens': 20.15.0(react@19.3.1)(supports-color@10.2.2)
       '@babel/runtime': 7.29.14
-      '@compiled/react': 1.0.2(react@19.3.1)
+      '@compiled/react': 2.0.0(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - react-dom
