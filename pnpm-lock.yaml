@@ -256,8 +256,8 @@ importers:
         specifier: 22.7.1
         version: 22.7.1(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/radio':
-        specifier: 10.2.6
-        version: 10.2.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
+        specifier: 10.2.7
+        version: 10.2.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/select':
         specifier: 23.2.2
         version: 23.2.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
@@ -648,8 +648,8 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/radio@10.2.6':
-    resolution: {integrity: sha512-fEqoKGB9E+fo0NWYnFbyt5+L+wnD0bFD38fCWFUN2UfosGcqruMnchLnoKZPrj7aT2xLXZoA9wG7SeV6DSkbnw==}
+  '@atlaskit/radio@10.2.7':
+    resolution: {integrity: sha512-i/lQrZHZ4e0PM59LucK5uDcZ4uBPMCaliY7BlrjbVE/cStMAn/RjJ8JhmCdMO5HxgKw9cWpzLAnLg0U8BF2m7Q==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
@@ -6396,15 +6396,15 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/radio@10.2.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)':
+  '@atlaskit/radio@10.2.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@atlaskit/css': 1.1.10(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/ds-lib': 8.0.1(react@19.3.1)
+      '@atlaskit/ds-lib': 9.0.0(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/theme': 28.2.6(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/tokens': 20.12.0(react@19.3.1)(supports-color@10.2.2)
+      '@atlaskit/tokens': 20.15.0(react@19.3.1)(supports-color@10.2.2)
       '@babel/runtime': 7.29.16
       '@compiled/react': 1.0.2(react@19.3.1)
       react: 19.3.1
