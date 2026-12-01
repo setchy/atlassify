@@ -48,7 +48,11 @@ vi.mock('../shared/logger', () => ({
 
 import { shell } from 'electron';
 
-import { openLogsDirectory, takeScreenshot } from './utils';
+import {
+  openLogsDirectory,
+  sanitizeExternalUrl,
+  takeScreenshot,
+} from './utils';
 
 function createMb() {
   return {
@@ -90,6 +94,32 @@ describe('main/utils', () => {
         expect.any(Error),
       ),
     );
+  });
+
+  describe('sanitizeExternalUrl', () => {
+    it.each([
+      ['https://example.com', 'https://example.com/'],
+      [
+        'https://example.com/path?query=1#hash',
+        'https://example.com/path?query=1#hash',
+      ],
+      ['http://localhost:3000', 'http://localhost:3000/'],
+    ])('allows %s', (url, expected) => {
+      expect(sanitizeExternalUrl(url)).toBe(expected);
+    });
+
+    it.each([
+      'file:///etc/passwd',
+      'javascript:alert(1)',
+      'smb://example.com/share',
+      'atlassify://open',
+      'https://user:password@example.com',
+      '/relative/path',
+      'not a url',
+      '',
+    ])('rejects %s', (url) => {
+      expect(sanitizeExternalUrl(url)).toBeNull();
+    });
   });
 
   it('openLogsDirectory opens directory when present', () => {
