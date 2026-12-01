@@ -265,8 +265,8 @@ importers:
         specifier: 20.4.4
         version: 20.4.4(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/tag':
-        specifier: 17.1.2
-        version: 17.1.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
+        specifier: 17.1.4
+        version: 17.1.4(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/tag-group':
         specifier: 13.4.3
         version: 13.4.3(react@19.3.1)(supports-color@10.2.2)
@@ -688,8 +688,8 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/tag@17.1.2':
-    resolution: {integrity: sha512-g7GZvYDzdvA0NTp0PYdkCrmPnne7a49+g3Po347DAqjQxl7X3XfrS5DUqt135kHiZhqrE5gXnLHBTCrW2mc1Uw==}
+  '@atlaskit/tag@17.1.4':
+    resolution: {integrity: sha512-K70lE/HgF9sestu45mghgvLgBUNiO/6st6dyIHiDx6b8njVpSdfACX3D7PyMdiZtKvxDPQOdHrnFnxX+rSNLPw==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
@@ -6430,7 +6430,7 @@ snapshots:
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/primitives': 22.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/spinner': 20.4.4(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/tag': 17.1.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
+      '@atlaskit/tag': 17.1.4(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/tokens': 20.15.0(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/top-layer': 8.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
       '@babel/runtime': 7.29.16
@@ -6522,23 +6522,23 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@atlaskit/tag@17.1.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)':
+  '@atlaskit/tag@17.1.4(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@atlaskit/avatar': 30.1.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
+      '@atlaskit/avatar': 31.0.4(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/css': 1.1.10(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/ds-lib': 8.0.1(react@19.3.1)
+      '@atlaskit/ds-lib': 9.0.0(react@19.3.1)
       '@atlaskit/icon': 38.2.0(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/link': 5.1.7(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/lozenge': 17.0.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/motion': 10.0.3(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/platform-feature-experiments': 0.3.2(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
-      '@atlaskit/primitives': 22.7.1(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
+      '@atlaskit/primitives': 22.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/spinner': 20.4.4(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/teams-avatar': 4.2.1(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/tokens': 20.12.0(react@19.3.1)(supports-color@10.2.2)
+      '@atlaskit/tokens': 20.15.0(react@19.3.1)(supports-color@10.2.2)
       '@babel/runtime': 7.29.16
       '@compiled/react': 1.0.2(react@19.3.1)
       react: 19.3.1
