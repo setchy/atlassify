@@ -223,8 +223,8 @@ importers:
         specifier: 25.8.3
         version: 25.8.3(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/checkbox':
-        specifier: 19.3.2
-        version: 19.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
+        specifier: 19.3.4
+        version: 19.3.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
       '@atlaskit/css':
         specifier: 1.1.10
         version: 1.1.10(react@19.3.1)(supports-color@10.2.2)
@@ -471,11 +471,6 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/avatar@30.1.2':
-    resolution: {integrity: sha512-90R6jccL4AJ5IVSaYZ3DgRIKBaIY32EH6loSu19kyhjtOyZGsnalriVBc/VU0zQdcoPxcxhnHSeme+W7UnYK/A==}
-    peerDependencies:
-      react: ^18.2.0 || ^19.0.0
-
   '@atlaskit/avatar@31.0.4':
     resolution: {integrity: sha512-p/AueUZ9+NskpZ0gLPaEVMwirWGsDl2o9kTHBQQmwpeZTu29ajqheJtkk5MRQiiEEHp9FbTCgvbbekFiXr/6Ow==}
     peerDependencies:
@@ -501,8 +496,8 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/checkbox@19.3.2':
-    resolution: {integrity: sha512-nB6nG8KaYBRRpqxyBUGXjkXUS+QB392B1+s9/H5URaSqQ/cVzg6Df6CDzWAdFhl1Y3JTc/M64sNyToVz4HUNtA==}
+  '@atlaskit/checkbox@19.3.4':
+    resolution: {integrity: sha512-hUOErjEhxF5rl94UWxeyA8LpLCM/vsscb2wNxUQgczRQ6sO1B/uN0nDTBk0CT3LNWrgCjNiwvP+K7w/k+ap4Bg==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
@@ -613,12 +608,6 @@ packages:
 
   '@atlaskit/popper@9.4.11':
     resolution: {integrity: sha512-MyRlhJovLIFQqagHCQbFDw/w6eKA6uX3mypdQak5Rkj9qcuI/H1OS4AaNLe+ZbzoYuD9aM2fiurzBnKZHXQSrA==}
-    peerDependencies:
-      react: ^18.2.0 || ^19.0.0
-      react-dom: ^18.2.0 || ^19.0.0
-
-  '@atlaskit/popup@10.2.9':
-    resolution: {integrity: sha512-1BPkElaViC1XHTQ2fWcswLX5doxPJZKhSCJTIzDs2FOEZGpdQZlsIsPYLMPq4vmYObQxGRtNIHgSu+nNZwYqNA==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
       react-dom: ^18.2.0 || ^19.0.0
@@ -5936,25 +5925,6 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/avatar@30.1.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)':
-    dependencies:
-      '@atlaskit/analytics-next': 12.6.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@atlaskit/css': 1.1.10(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/ds-lib': 8.0.1(react@19.3.1)
-      '@atlaskit/icon': 38.2.0(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
-      '@atlaskit/popup': 10.2.9(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/primitives': 22.7.1(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
-      '@atlaskit/tokens': 20.15.0(react@19.3.1)(supports-color@10.2.2)
-      '@babel/runtime': 7.29.16
-      '@compiled/react': 1.0.2(react@19.3.1)
-      react: 19.3.1
-    transitivePeerDependencies:
-      - '@types/react'
-      - react-dom
-      - supports-color
-
   '@atlaskit/avatar@31.0.4(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -6033,16 +6003,16 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/checkbox@19.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)':
+  '@atlaskit/checkbox@19.3.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@atlaskit/css': 1.1.10(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/ds-lib': 8.0.1(react@19.3.1)
+      '@atlaskit/ds-lib': 9.0.0(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.15.0(react@19.3.1)(supports-color@10.2.2)
       '@babel/runtime': 7.29.16
-      '@compiled/react': 1.0.2(react@19.3.1)
+      '@compiled/react': 2.0.0(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - react-dom
@@ -6341,31 +6311,6 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       react-popper: 2.3.0(@popperjs/core@2.11.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     transitivePeerDependencies:
-      - supports-color
-
-  '@atlaskit/popup@10.2.9(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)':
-    dependencies:
-      '@atlaskit/css': 1.1.10(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/ds-lib': 9.0.0(react@19.3.1)
-      '@atlaskit/layering': 6.1.0(react@19.3.1)
-      '@atlaskit/motion': 10.0.3(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
-      '@atlaskit/popper': 9.4.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/portal': 7.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/primitives': 22.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
-      '@atlaskit/tokens': 20.15.0(react@19.3.1)(supports-color@10.2.2)
-      '@atlaskit/top-layer': 8.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
-      '@babel/runtime': 7.29.16
-      '@compiled/react': 2.0.0(react@19.3.1)
-      bind-event-listener: 3.0.0
-      focus-trap: 2.4.6
-      memoize-one: 6.0.0
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-      tiny-invariant: 1.3.3
-    transitivePeerDependencies:
-      - '@types/react'
       - supports-color
 
   '@atlaskit/popup@11.0.6(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)':
