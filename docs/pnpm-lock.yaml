@@ -198,8 +198,8 @@ importers:
         specifier: 4.3.5
         version: 4.3.5(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       accessible-astro-components:
-        specifier: 5.8.1
-        version: 5.8.1(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: 5.9.0
+        version: 5.9.0(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       astro:
         specifier: 7.4.13
         version: 7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
@@ -1331,8 +1331,8 @@ packages:
   '@vscode/l10n@0.0.18':
     resolution: {integrity: sha512-KYSIHVmslkaCDyw013pphY+d7x1qV8IZupYfeIfzNA+nsaWHbn5uPuQRvdRFsa9zFzGeudPuoGoZ1Op4jrJXIQ==}
 
-  accessible-astro-components@5.8.1:
-    resolution: {integrity: sha512-G7G6y2DVJEByxv0OManoZf24z5qIJAijOaXuwjRMHOl6cZcu1Yrkn3sQfZzsG2n54koYdjzI+x5mh8pOiF1sTA==}
+  accessible-astro-components@5.9.0:
+    resolution: {integrity: sha512-ZjoSAaQFhHzVSiM3zzcteg8r7KPeC0ASmkeQcHi8KiGwsnUtxA6KXI7nY8SUBed9kWulAtzCh53egzKGYNIlAw==}
     engines: {node: ^18.20.8 || ^20.3.0 || >=22.0.0}
     peerDependencies:
       astro: ^5.0.0 || ^6.0.0 || ^7.0.0
@@ -3481,7 +3481,7 @@ snapshots:
 
   '@vscode/l10n@0.0.18': {}
 
-  accessible-astro-components@5.8.1(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)):
+  accessible-astro-components@5.9.0(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       astro: 7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
 
