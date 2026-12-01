@@ -189,7 +189,7 @@ catalogs:
 
 overrides:
   react-is: 19.3.1
-  cross-spawn: 7.0.6
+  cross-spawn: 7.1.0
   got: 11.8.6
   electron: 45.5.0
 
@@ -3300,8 +3300,8 @@ packages:
   cross-dirname@0.1.0:
     resolution: {integrity: sha512-+R08/oI0nl3vfPcqftZRpytksBXDzOUveBq/NBVx0sUp1axwzPQrKinNx5yd5sxPu8j1wIy8AfnVQ+5eFdha6Q==}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.0:
+    resolution: {integrity: sha512-/PHUIV1x/hZLpJN8KmyV2aYkT8pll4RjQ59TmhwkL/9B4HdOtlBQ2pos6iB2cfVRzpGHk3HXlRa8sdVYrPjIYw==}
     engines: {node: '>= 8'}
 
   crypto-random-string@2.0.0:
@@ -7906,7 +7906,7 @@ snapshots:
 
   '@malept/cross-spawn-promise@2.0.0':
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.0
 
   '@malept/flatpak-bundler@0.4.0(supports-color@10.2.2)':
     dependencies:
@@ -9006,7 +9006,7 @@ snapshots:
       '@types/debug': 4.1.13
       builder-util-runtime: 9.7.0(supports-color@10.2.2)
       chalk: 4.1.2
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.0
       debug: 4.4.3(supports-color@10.2.2)
       fs-extra: 10.1.0
       http-proxy-agent: 7.0.2(supports-color@10.2.2)
@@ -9209,7 +9209,7 @@ snapshots:
   cross-dirname@0.1.0:
     optional: true
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.0:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -9546,7 +9546,7 @@ snapshots:
 
   execa@5.1.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.0
       get-stream: 6.0.1
       human-signals: 2.1.0
       is-stream: 2.0.1
@@ -10827,7 +10827,7 @@ snapshots:
 
   react-devtools@8.0.0(supports-color@10.2.2):
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.0
       electron: 45.5.0(supports-color@10.2.2)
       internal-ip: 6.2.0
       minimist: 1.2.8
