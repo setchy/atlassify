@@ -86,12 +86,16 @@ a:not(.atlassify-repo) {
   transition: opacity 0.2s;
 }
 
+.faq-item .faq-copy-link:focus-visible {
+  opacity: 1;
+}
+
 .faq-item details[open] .faq-copy-link {
   opacity: 0.4;
 }
 
-.faq-item details[open]:hover .faq-copy-link,
-.faq-item .faq-copy-link:focus-visible {
+.faq-item details[open] .faq-copy-link:hover,
+.faq-item details[open] .faq-copy-link:focus-visible {
   opacity: 1;
 }
 
