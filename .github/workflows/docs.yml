@@ -23,7 +23,7 @@ concurrency:
 jobs:
   lint:
     name: Lint Docs
-    uses: ./.github/workflows/lint.yml
+    uses: $/.github/workflows/lint.yml
     permissions:
       contents: read
     with:

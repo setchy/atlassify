@@ -5,14 +5,13 @@ import {
   EVENTS,
   type IAutoLaunch,
   type IKeyboardShortcut,
-  type IOpenExternal,
 } from '../../shared/events';
-import { logError, logInfo, toError } from '../../shared/logger';
+import { logError, logInfo, logWarn, toError } from '../../shared/logger';
 
 import { onMainEvent, sendRendererEvent } from '../events';
 import { applyKeepWindowOnBlur } from '../lifecycle/window';
 import { setX11Backend } from '../ozone';
-import { isDevMode } from '../utils';
+import { isDevMode, sanitizeExternalUrl } from '../utils';
 
 /**
  * Register IPC handlers for OS-level system operations.
@@ -42,9 +41,22 @@ export function registerSystemHandlers(mb: Menubar): void {
   /**
    * Open the given URL in the user's default browser, with an option to activate the app.
    */
-  onMainEvent(EVENTS.OPEN_EXTERNAL, (_, { url, activate }: IOpenExternal) =>
-    shell.openExternal(url, { activate }),
-  );
+  onMainEvent(EVENTS.OPEN_EXTERNAL, (_, payload) => {
+    const { url, activate } = payload ?? {};
+    if (typeof url !== 'string' || typeof activate !== 'boolean') {
+      return;
+    }
+
+    // Validate at the IPC boundary; the renderer's link filter is not a security boundary.
+    const safeUrl = sanitizeExternalUrl(url);
+    if (!safeUrl) {
+      return;
+    }
+
+    void shell.openExternal(safeUrl, { activate }).catch(() => {
+      logWarn('main:open-external', 'Failed to open external link');
+    });
+  });
 
   /**
    * Register or unregister a global keyboard shortcut that toggles the menubar window visibility.

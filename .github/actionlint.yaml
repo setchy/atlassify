@@ -3,3 +3,6 @@ paths:
     ignore:
       # actionlint 1.7.12 does not recognize the lockfile-aware $/ local action syntax.
       - '^specifying action "\$/\.github/actions/setup-node" in invalid format because ref is missing\.'
+      # actionlint 1.7.12 does not recognize the $/ reusable workflow syntax.
+      # Remove once https://github.com/rhysd/actionlint/issues/732 is fixed.
+      - '^reusable workflow call "\$/\.github/workflows/.+" at "uses" is not following the format '

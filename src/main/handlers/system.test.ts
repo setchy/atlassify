@@ -1,13 +1,22 @@
-import { globalShortcut } from 'electron';
+import { globalShortcut, shell } from 'electron';
 import type { Menubar } from 'electron-menubar';
 
 import { EVENTS } from '../../shared/events';
+import { logWarn } from '../../shared/logger';
 
 import { registerSystemHandlers } from './system';
 
 const onMock = vi.fn();
 const applyKeepWindowOnBlurMock = vi.fn();
 const setX11BackendMock = vi.fn();
+
+vi.mock('../../shared/logger', () => ({
+  logInfo: vi.fn(),
+  logWarn: vi.fn(),
+  logError: vi.fn(),
+  toError: (err: unknown) =>
+    err instanceof Error ? err : new Error(String(err)),
+}));
 
 vi.mock('../lifecycle/window', () => ({
   applyKeepWindowOnBlur: (...args: unknown[]) =>
@@ -30,7 +39,7 @@ vi.mock('electron', () => ({
     setLoginItemSettings: vi.fn(),
   } satisfies Pick<Electron.App, 'setLoginItemSettings'>,
   shell: {
-    openExternal: vi.fn(),
+    openExternal: vi.fn(async () => undefined),
   } satisfies Pick<Electron.Shell, 'openExternal'>,
   powerMonitor: {
     on: vi.fn(),
@@ -71,6 +80,78 @@ describe('main/handlers/system.ts', () => {
       expect(registeredEvents).toContain(EVENTS.UPDATE_AUTO_LAUNCH);
       expect(registeredEvents).toContain(EVENTS.UPDATE_KEEP_WINDOW_ON_BLUR);
       expect(registeredEvents).toContain(EVENTS.UPDATE_USE_X11_BACKEND);
+    });
+
+    describe('OPEN_EXTERNAL', () => {
+      function openExternal(payload: unknown) {
+        registerSystemHandlers(menubar);
+        const call = onMock.mock.calls.find(
+          ([eventName]) => eventName === EVENTS.OPEN_EXTERNAL,
+        );
+        if (!call) {
+          throw new Error('OPEN_EXTERNAL handler not registered');
+        }
+        call[1]({}, payload);
+      }
+
+      beforeEach(() => {
+        vi.mocked(shell.openExternal).mockClear();
+        vi.mocked(logWarn).mockClear();
+      });
+
+      it.each([
+        [
+          'HTTPS://GitHub.com/setchy/atlassify',
+          'https://github.com/setchy/atlassify',
+        ],
+        [
+          'http://git.internal:3000/issues/42',
+          'http://git.internal:3000/issues/42',
+        ],
+      ])('opens %s in the default browser', (url, expected) => {
+        openExternal({ url, activate: true });
+
+        expect(shell.openExternal).toHaveBeenCalledExactlyOnceWith(expected, {
+          activate: true,
+        });
+      });
+
+      it.each([
+        'file:///etc/passwd',
+        'javascript:alert(1)',
+        'atlassify://open',
+        '//example.com',
+        '/relative/path',
+        'https://',
+        'https://user:password@example.com',
+      ])('does not open unsupported or malformed URL %s', (url) => {
+        openExternal({ url, activate: true });
+
+        expect(shell.openExternal).not.toHaveBeenCalled();
+      });
+
+      it('ignores malformed IPC payloads', () => {
+        openExternal(undefined);
+        openExternal(null);
+        openExternal({ url: 42, activate: true });
+        openExternal({ url: 'https://example.com', activate: 'true' });
+
+        expect(shell.openExternal).not.toHaveBeenCalled();
+      });
+
+      it('handles failures to open the default browser', async () => {
+        vi.mocked(shell.openExternal).mockRejectedValueOnce(
+          new Error('no browser'),
+        );
+
+        openExternal({ url: 'https://example.com', activate: true });
+        await Promise.resolve();
+
+        expect(logWarn).toHaveBeenCalledWith(
+          'main:open-external',
+          'Failed to open external link',
+        );
+      });
     });
 
     it('forwards keep-window-on-blur changes to menubar', () => {
