@@ -189,7 +189,7 @@ catalogs:
 
 overrides:
   react-is: 19.3.1
-  cross-spawn: 7.1.0
+  cross-spawn: 7.1.1
   got: 11.8.6
   electron: 45.5.0
 
@@ -508,11 +508,6 @@ packages:
 
   '@atlaskit/css@1.1.10':
     resolution: {integrity: sha512-IXn/G0aoelqH4CV8wGvQb5ar0XsszWKAIQ5cq04K9TPux2VtRV/75so19z89bPBGYS6IniJ0xlNLYXp4SyMOnQ==}
-    peerDependencies:
-      react: ^18.2.0 || ^19.0.0
-
-  '@atlaskit/ds-lib@8.0.1':
-    resolution: {integrity: sha512-kvuOp8D4CMMd82zK/BJztOKl18UZeZwpdWds5Mhy1FFhvHiMqFU0vzIcE4J5vL2Fz4UYPjkOce4bAFvBsYV8WQ==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
@@ -3279,8 +3274,8 @@ packages:
   cross-dirname@0.1.0:
     resolution: {integrity: sha512-+R08/oI0nl3vfPcqftZRpytksBXDzOUveBq/NBVx0sUp1axwzPQrKinNx5yd5sxPu8j1wIy8AfnVQ+5eFdha6Q==}
 
-  cross-spawn@7.1.0:
-    resolution: {integrity: sha512-/PHUIV1x/hZLpJN8KmyV2aYkT8pll4RjQ59TmhwkL/9B4HdOtlBQ2pos6iB2cfVRzpGHk3HXlRa8sdVYrPjIYw==}
+  cross-spawn@7.1.1:
+    resolution: {integrity: sha512-5C1f5EJPk6MZcJQRmWrfv8T5Vo+9H/OIZTOJdrTAZlmQDeMdmZxMQD6IHJMkvmF253SajbDvJ8UHJy3xjj9tyA==}
     engines: {node: '>= 8'}
 
   crypto-random-string@2.0.0:
@@ -6030,13 +6025,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@atlaskit/ds-lib@8.0.1(react@19.3.1)':
-    dependencies:
-      '@babel/runtime': 7.29.16
-      bind-event-listener: 3.0.0
-      react: 19.3.1
-      tiny-invariant: 1.3.3
-
   '@atlaskit/ds-lib@9.0.0(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.29.16
@@ -7812,7 +7800,7 @@ snapshots:
 
   '@malept/cross-spawn-promise@2.0.0':
     dependencies:
-      cross-spawn: 7.1.0
+      cross-spawn: 7.1.1
 
   '@malept/flatpak-bundler@0.4.0(supports-color@10.2.2)':
     dependencies:
@@ -8912,7 +8900,7 @@ snapshots:
       '@types/debug': 4.1.13
       builder-util-runtime: 9.7.0(supports-color@10.2.2)
       chalk: 4.1.2
-      cross-spawn: 7.1.0
+      cross-spawn: 7.1.1
       debug: 4.4.3(supports-color@10.2.2)
       fs-extra: 10.1.0
       http-proxy-agent: 7.0.2(supports-color@10.2.2)
@@ -9115,7 +9103,7 @@ snapshots:
   cross-dirname@0.1.0:
     optional: true
 
-  cross-spawn@7.1.0:
+  cross-spawn@7.1.1:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -9452,7 +9440,7 @@ snapshots:
 
   execa@5.1.1:
     dependencies:
-      cross-spawn: 7.1.0
+      cross-spawn: 7.1.1
       get-stream: 6.0.1
       human-signals: 2.1.0
       is-stream: 2.0.1
@@ -10733,7 +10721,7 @@ snapshots:
 
   react-devtools@8.0.0(supports-color@10.2.2):
     dependencies:
-      cross-spawn: 7.1.0
+      cross-spawn: 7.1.1
       electron: 45.5.0(supports-color@10.2.2)
       internal-ip: 6.2.0
       minimist: 1.2.8
