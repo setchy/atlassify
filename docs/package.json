@@ -50,7 +50,7 @@
     "@octokit/openapi-types": "30.0.0",
     "@tailwindcss/vite": "4.3.5",
     "accessible-astro-components": "5.9.0",
-    "astro": "7.4.13",
+    "astro": "7.4.14",
     "astro-icon": "1.2.0",
     "date-fns": "4.4.0",
     "octokit": "5.0.5",
