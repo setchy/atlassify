@@ -1,0 +1,31 @@
+src/renderer/components/primitives/Header.tsx
+  s_19a1f688b24d65::t_0cf999fbc8f760 35
+src/renderer/hooks/useGlobalShortcuts.ts
+  s_19a1f688b24d65::t_f15be10337c469 122,124,139,150,152
+src/renderer/hooks/useNotifications.ts
+  s_19a1f688b24d65::t_f2be981c707a8f 222
+src/renderer/routes/Accounts.tsx
+  s_19a1f688b24d65::t_cb25a38db1360e 54,142
+src/renderer/routes/Landing.tsx
+  s_19a1f688b24d65::t_40dfb2951b6a4a 51
+src/renderer/routes/Login.tsx
+  s_19a1f688b24d65::t_d6be346afcecf3 68
+src/renderer/routes/ManageAccount.tsx
+  s_19a1f688b24d65::t_d4bcc5e42290dd 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "728412b4e5e357a9763c057cd694b7c6a6b17fcf",
+  "prompts": {},
+  "sessions": {
+    "s_19a1f688b24d65": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d9fc51a17ffeonSktMdqSHPMab",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Adam Setch <adam.setch@outlook.com>"
+    }
+  }
+}
