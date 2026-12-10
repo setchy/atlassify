@@ -219,7 +219,7 @@ export const useNotifications = (): UseNotificationsResult => {
    */
   useEffect(() => {
     return window.atlassify.onSystemWake(() => {
-      refetchRef.current();
+      void refetchRef.current();
     });
   }, []);
 

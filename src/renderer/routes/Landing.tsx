@@ -48,7 +48,7 @@ export function LandingRoute() {
   useEffect(() => {
     if (isLoggedIn) {
       showWindow();
-      navigate('/', { replace: true });
+      void navigate('/', { replace: true });
     }
   }, [isLoggedIn]);
 
