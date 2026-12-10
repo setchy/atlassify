@@ -244,8 +244,8 @@ importers:
         specifier: 7.13.0
         version: 7.13.0(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/inline-message':
-        specifier: 16.4.11
-        version: 16.4.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+        specifier: 16.4.12
+        version: 16.4.12(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/logo':
         specifier: 23.3.3
         version: 23.3.3(react@19.3.1)(supports-color@11.0.0)
@@ -552,8 +552,8 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/inline-message@16.4.11':
-    resolution: {integrity: sha512-e9eyEuNHr/l6BZmqh8eOygo8PPnppooETNxOn4jQ+YiAtiniKQS7Pc5GH28ZX90EPm8WNi2JjpWDGMlyFTgv1g==}
+  '@atlaskit/inline-message@16.4.12':
+    resolution: {integrity: sha512-RDm8KyOsBnt8ulb1Evd1hZinBgFNcR4HxZoL5yD9Xt9t/BA3BgdUdtJk42n70vL0yqzuDjzqdieZ34mJfCeEJg==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
@@ -6149,16 +6149,16 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@atlaskit/inline-message@16.4.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
+  '@atlaskit/inline-message@16.4.12(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/button': 25.8.3(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.0(react@19.3.1)
-      '@atlaskit/icon': 38.2.0(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/icon': 38.3.0(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/link': 5.1.7(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/popper': 9.4.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
-      '@atlaskit/popup': 11.0.6(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
-      '@atlaskit/primitives': 22.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/popup': 11.1.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/primitives': 23.0.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/theme': 28.2.6(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/tokens': 20.15.0(react@19.3.1)(supports-color@11.0.0)
@@ -6324,7 +6324,7 @@ snapshots:
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.15.0(react@19.3.1)(supports-color@11.0.0)
-      '@atlaskit/top-layer': 8.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/top-layer': 8.3.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.16
       '@compiled/react': 2.0.0(react@19.3.1)
       '@popperjs/core': 2.11.8
