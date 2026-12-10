@@ -241,8 +241,8 @@ importers:
         specifier: 38.3.0
         version: 38.3.0(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/icon-lab':
-        specifier: 7.13.0
-        version: 7.13.0(react@19.3.1)(supports-color@11.0.0)
+        specifier: 7.14.0
+        version: 7.14.0(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/inline-message':
         specifier: 16.4.12
         version: 16.4.12(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
@@ -537,8 +537,8 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/icon-lab@7.13.0':
-    resolution: {integrity: sha512-Nn6juOHsM3TWt7XBIIWsQpX8ifzGHKWgbxgCPQaSzc6ZdAnDI1NwkmpvosH8j02z9TuXFLXgLyKdCnwmPjZY9A==}
+  '@atlaskit/icon-lab@7.14.0':
+    resolution: {integrity: sha512-1BCLkZRIBqwCAdWK0bih6SPUbq84Qplqp0L+c13GWQLfQ9fGiv+58k6bqlthVbCNVVbSnLUUm1UWUL8weQCdrw==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
@@ -6013,7 +6013,7 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@atlaskit/icon-lab@7.13.0(react@19.3.1)(supports-color@11.0.0)':
+  '@atlaskit/icon-lab@7.14.0(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/icon': 38.3.0(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
