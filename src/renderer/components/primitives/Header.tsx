@@ -32,7 +32,7 @@ export function Header(props: HeaderProps) {
             icon={ArrowLeftIcon}
             label="Go Back"
             onClick={() => {
-              navigate(-1);
+              void navigate(-1);
               if (props.fetchOnBack) {
                 void fetchNotifications();
               }

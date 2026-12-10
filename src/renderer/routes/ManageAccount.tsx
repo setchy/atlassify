@@ -22,7 +22,7 @@ export function ManageAccountRoute() {
 
   useEffect(() => {
     if (!account) {
-      navigate('/accounts', { replace: true });
+      void navigate('/accounts', { replace: true });
     }
   }, [account]);
 

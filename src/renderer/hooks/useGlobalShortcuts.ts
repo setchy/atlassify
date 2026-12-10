@@ -119,9 +119,9 @@ export function useGlobalShortcuts({
         isAllowed: isLoggedIn,
         action: () => {
           if (isOnFiltersRoute) {
-            navigate('/', { replace: true });
+            void navigate('/', { replace: true });
           } else {
-            navigate('/filters');
+            void navigate('/filters');
           }
         },
       },
@@ -136,7 +136,7 @@ export function useGlobalShortcuts({
           trackEvent('Action', { name: 'Refresh' });
 
           if (!isOnNotificationsRoute) {
-            navigate('/', { replace: true });
+            void navigate('/', { replace: true });
           }
 
           void fetchNotifications();
@@ -147,9 +147,9 @@ export function useGlobalShortcuts({
         isAllowed: isLoggedIn,
         action: () => {
           if (isOnSettingsRoute) {
-            navigate('/', { replace: true });
+            void navigate('/', { replace: true });
           } else {
-            navigate('/settings');
+            void navigate('/settings');
           }
         },
       },

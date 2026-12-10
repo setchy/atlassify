@@ -51,7 +51,7 @@ export function AccountsRoute() {
   const logoutAccount = useCallback(
     (account: Account) => {
       removeAccount(account);
-      navigate(-1);
+      void navigate(-1);
     },
     [removeAccount],
   );
@@ -139,7 +139,7 @@ export function AccountsRoute() {
                           button.classList.add('animate-spin');
 
                           await refreshAccount(account);
-                          navigate('/accounts', {
+                          void navigate('/accounts', {
                             replace: true,
                           });
 

@@ -65,7 +65,7 @@ export function LoginRoute() {
       try {
         await checkIfCredentialsAreValid(data.username, data.token);
         await createAccount(data.username, data.token);
-        navigate(-1);
+        void navigate(-1);
       } catch (err) {
         rendererLogError(
           'loginUser',
