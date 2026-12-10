@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
         - 'pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1'
-        - 'voidzero-dev/setup-vp@v1.22.0'
+        - 'voidzero-dev/setup-vp@v1.22.1'
     '.github/workflows/ci.yml': []
     '.github/workflows/docs.yml':
         - 'actions/checkout@v7.0.1'
@@ -23,7 +23,7 @@ workflows:
         - 'actions/github-script@v9.0.0'
         - 'actions/upload-artifact@v7.0.2'
         - 'pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1'
-        - 'voidzero-dev/setup-vp@v1.22.0'
+        - 'voidzero-dev/setup-vp@v1.22.1'
     '.github/workflows/release.yml':
         - 'googleapis/release-please-action@v5.0.2'
     '.github/workflows/renovate.yml':
@@ -98,9 +98,9 @@ dependencies:
         commit: 'sha1-70bad232163b09d998ea0707ee80c0ec80798c16'
         owner_id: 545988
         repo_id: 366408409
-    'voidzero-dev/setup-vp@v1.22.0':
-        ref: 'v1.22.0'
-        commit: 'sha1-cab1ab9eaff52d4857875f4f2c016e36af8f2c76'
+    'voidzero-dev/setup-vp@v1.22.1':
+        ref: 'v1.22.1'
+        commit: 'sha1-12ac3887d08942687c0a9b09c59b320aacd7bf11'
         owner_id: 149750581
         repo_id: 1133264797
     'zizmorcore/zizmor-action@v0.9.2':
