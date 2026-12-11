@@ -1,0 +1,18 @@
+.github/workflows/actions.lock
+  h_ac004aadb63da9 28,81-83
+.github/workflows/publish.yml
+  h_ac004aadb63da9 173,175
+.github/workflows/release.yml
+  h_ac004aadb63da9 28-29,45-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dc023c07bc5b5f2b4bb48b907eae7d181f7933df",
+  "prompts": {},
+  "humans": {
+    "h_ac004aadb63da9": {
+      "author": "Adam Setch <adam.setch@outlook.com>"
+    }
+  }
+}
