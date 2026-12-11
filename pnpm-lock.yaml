@@ -259,8 +259,8 @@ importers:
         specifier: 10.2.7
         version: 10.2.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/select':
-        specifier: 23.3.5
-        version: 23.3.5(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+        specifier: 23.3.6
+        version: 23.3.6(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/spinner':
         specifier: 20.4.4
         version: 20.4.4(react@19.3.1)(supports-color@11.0.0)
@@ -646,8 +646,8 @@ packages:
     peerDependencies:
       react: ^18.2.0
 
-  '@atlaskit/select@23.3.5':
-    resolution: {integrity: sha512-HIqkFkqXzQTlBSMjEQI0Hhp+15LsPyMreDZSUs4FgPNAeluLL70yArD/VRXpOtrgXiiO3PY5YvCZnXhrLRwmBA==}
+  '@atlaskit/select@23.3.6':
+    resolution: {integrity: sha512-FzJn4jl0snpAmYi+nnBAxpzB5Ci9r31z0Ewos4N+20MlF9AXSYXIk2IXjIYujEFBu3y+KDpZigffuExO08hpyQ==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
       react-dom: ^18.2.0 || ^19.0.0
@@ -6324,7 +6324,7 @@ snapshots:
       react: 19.3.1
       uuid: 11.1.1
 
-  '@atlaskit/select@23.3.5(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
+  '@atlaskit/select@23.3.6(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
