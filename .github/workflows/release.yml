@@ -25,7 +25,7 @@ jobs:
     steps:
       - name: Run release-please (releases)
         id: release
-        uses: googleapis/release-please-action@v5.0.2
+        uses: googleapis/release-please-action@v5.0.3
         with:
           skip-github-pull-request: true
 
@@ -41,8 +41,8 @@ jobs:
       - name: Run release-please (release PR)
         id: pr
         if: ${{ steps.release.outputs.release_created != 'true' && steps.drafts.outputs.count == '0' }}
-        # TODO: Pass include-commit-authors when https://github.com/googleapis/release-please-action/pull/1166 is released.
-        uses: googleapis/release-please-action@v5.0.2
+        # Commit author attribution is enabled in release-please-config.json.
+        uses: googleapis/release-please-action@v5.0.3
         with:
           skip-github-release: true
 
