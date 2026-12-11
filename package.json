@@ -151,7 +151,7 @@
     "rimraf": "6.1.4",
     "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "vite-plugin-checker": "1.1.0",
     "vite-plugin-electron": "1.2.0",
     "vite-plus": "catalog:",
