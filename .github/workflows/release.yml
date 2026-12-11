@@ -25,8 +25,7 @@ jobs:
     steps:
       - name: Run release-please (releases)
         id: release
-        # Use the locked main ref until a tag includes the rebuilt 17.12.0 bundle.
-        uses: googleapis/release-please-action@main
+        uses: googleapis/release-please-action@v5.0.3
         with:
           skip-github-pull-request: true
 
@@ -43,7 +42,7 @@ jobs:
         id: pr
         if: ${{ steps.release.outputs.release_created != 'true' && steps.drafts.outputs.count == '0' }}
         # Commit author attribution is enabled in release-please-config.json.
-        uses: googleapis/release-please-action@main
+        uses: googleapis/release-please-action@v5.0.3
         with:
           skip-github-release: true
 
