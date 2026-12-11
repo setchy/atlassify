@@ -1,5 +1,24 @@
 # Changelog
 
+## [3.17.6](https://github.com/setchy/atlassify/compare/v3.17.5...v3.17.6) (2026-12-11)
+
+
+### 📦 Dependency Updates (Core)
+
+* **deps-core:** update @atlaskit/avatar to v31.0.6 ([#4212](https://github.com/setchy/atlassify/issues/4212)) ([68f3682](https://github.com/setchy/atlassify/commit/68f3682ab6d30c9c4147e1467e6b1c63e0a0aaa1))
+* **deps-core:** update @atlaskit/avatar-group to v14.4.17 ([#4213](https://github.com/setchy/atlassify/issues/4213)) ([5b27c90](https://github.com/setchy/atlassify/commit/5b27c903b77035ea3904452483365c65f7b66897))
+* **deps-core:** update @atlaskit/form to v18.3.6 ([#4214](https://github.com/setchy/atlassify/issues/4214)) ([f71c893](https://github.com/setchy/atlassify/commit/f71c893569e280254375cda8f94ba510d5b19659))
+* **deps-core:** update @atlaskit/modal-dialog to v17.4.3 ([#4215](https://github.com/setchy/atlassify/issues/4215)) ([aa1fd29](https://github.com/setchy/atlassify/commit/aa1fd295eb0cfd06f2a7e0703d436f0298b3e697))
+* **deps-core:** update @atlaskit/select to v23.3.6 ([#4216](https://github.com/setchy/atlassify/issues/4216)) ([cd35605](https://github.com/setchy/atlassify/commit/cd3560528e6318ba2ca8bad03accde557d06e0c3))
+* **deps-core:** update @atlaskit/tag to v17.2.0 ([#4219](https://github.com/setchy/atlassify/issues/4219)) ([1406164](https://github.com/setchy/atlassify/commit/14061649e942c6bc08897f5bdbf2b2f5719f0085))
+* **deps-core:** update @tanstack/react-query to v5.108.7 ([#4217](https://github.com/setchy/atlassify/issues/4217)) ([a24997f](https://github.com/setchy/atlassify/commit/a24997f4ecd5f4c9940b866702ec1e5f65b393c0))
+
+
+### 📦 Dependency Updates (Other)
+
+* **deps:** update pnpm to v12.28.0 ([#4220](https://github.com/setchy/atlassify/issues/4220)) ([2bcd74b](https://github.com/setchy/atlassify/commit/2bcd74b7c40a6f5ea33a85cd3880a2c2c070eace))
+* **deps:** update vite to v8.4.2 ([#4218](https://github.com/setchy/atlassify/issues/4218)) ([b27557e](https://github.com/setchy/atlassify/commit/b27557ea2e47d4b700b4c0caf0a4040a66e2ca5c))
+
 ## [3.17.5](https://github.com/setchy/atlassify/compare/v3.17.4...v3.17.5) (2026-12-10)
 
 
