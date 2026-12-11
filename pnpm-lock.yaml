@@ -214,8 +214,8 @@ importers:
         specifier: 31.0.5
         version: 31.0.5(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/avatar-group':
-        specifier: 14.4.16
-        version: 14.4.16(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+        specifier: 14.4.17
+        version: 14.4.17(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/badge':
         specifier: 22.0.1
         version: 22.0.1(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
@@ -466,8 +466,8 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/avatar-group@14.4.16':
-    resolution: {integrity: sha512-CBhCHv+0eBnJa+cLRKXz+v/18KVIU608bIamNucR1ok0T72I5ma2vy4cVuGAopDQxByBOz3MdTu7I99WsYKlCQ==}
+  '@atlaskit/avatar-group@14.4.17':
+    resolution: {integrity: sha512-lE17Tlgp2GCg/YBA9P1mvoihCfGlmOJP0t+ZpDshsW1XUqmSpyRQkiyAFwsjDfUyKy6Q1qAWWECj7BW62etiLA==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
@@ -5795,7 +5795,7 @@ snapshots:
       '@babel/runtime': 7.29.17
       react: 19.3.1
 
-  '@atlaskit/avatar-group@14.4.16(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
+  '@atlaskit/avatar-group@14.4.17(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/avatar': 31.0.5(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/css': 1.1.10(react@19.3.1)(supports-color@11.0.0)
