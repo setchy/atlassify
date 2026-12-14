@@ -1,0 +1,19 @@
+.github/workflows/actions.lock
+  s_8b77c69ad3c1b7::t_3c5722a2cc4594 27-28,81-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "db81fd106b57d3f2685495d7ec2f02fa49bc710c",
+  "prompts": {},
+  "sessions": {
+    "s_8b77c69ad3c1b7": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8a2d3eb0ffeKMgzfYmwC3NTN0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Adam Setch <adam.setch@outlook.com>"
+    }
+  }
+}
