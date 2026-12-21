@@ -100,7 +100,7 @@
     "@atlaskit/modal-dialog": "17.5.2",
     "@atlaskit/primitives": "23.0.0",
     "@atlaskit/radio": "10.2.8",
-    "@atlaskit/select": "23.3.6",
+    "@atlaskit/select": "23.3.12",
     "@atlaskit/spinner": "20.4.5",
     "@atlaskit/tag": "17.2.0",
     "@atlaskit/tag-group": "13.4.3",
