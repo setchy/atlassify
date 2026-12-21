@@ -513,86 +513,90 @@ exports[`renderer/components/notifications/NotificationContent.tsx > renders gro
                   <li
                     class="_6rthze3t _1pfhze3t _12l2x0bf _ahbqze3t"
                   >
-                    <div
-                      role="presentation"
-                    >
+                    <div>
                       <div
-                        class="_12ji1r31 _1qu2glyw _12y3idpf _1e0c1o8l _1bsb1ns9 _kqswh2mm"
-                        style="z-index: 5;"
+                        role="presentation"
                       >
-                        <a
-                          aria-label="User 1"
-                          class="_11q7cxp3 _vchh1ntv _16qs1nhn _19itglyw _12ji1r31 _1qu2glyw _12y31o36 _1reo15vq _18m915vq _1e0c1txw _kqswh2mm _4cvr1fhb _1bah1h6o _2lx21bp4 _80omtlke _6rthv77o _1pfhv77o _12l2v77o _ahbqv77o _85i5ze3t _1q51ze3t _y4tize3t _bozgze3t _9v7aze3t _qc5o1p41 _z0ai1osq _18postnw _1hfk1j28 _aetrf705 _1peqidpf _11fnglyw _1ejjglyw _mizu1v1w _1ah3v77o _ra3xnqa1 _128mdkaa _4dave4h9 _v564ieh6 _t9ec1aqe _2rko1qll _14mj1qll _1bsb7vkz _4t3i7vkz _4tpu1f0r _ez1ykb7n _gcm1jer9 _eeh8kb7n _jlxit94y"
-                          href="#"
-                          style="--avatar-bg-color: var(--ds-surface, #FFFFFF); --avatar-box-shadow: 0 0 0 2px var(--ds-surface, #FFFFFF);"
+                        <div
+                          class="_12ji1r31 _1qu2glyw _12y3idpf _1e0c1o8l _1bsb1ns9 _kqswh2mm"
+                          style="z-index: 5;"
                         >
-                          <span
-                            class="_1e0c1txw _1bsb1osq _4t3i1osq _bfhk7qp0 _w8l57vkz _17527vkz"
+                          <a
+                            aria-label="User 1"
+                            class="_11q7cxp3 _vchh1ntv _16qs1nhn _19itglyw _12ji1r31 _1qu2glyw _12y31o36 _1reo15vq _18m915vq _1e0c1txw _kqswh2mm _4cvr1fhb _1bah1h6o _2lx21bp4 _80omtlke _6rthv77o _1pfhv77o _12l2v77o _ahbqv77o _85i5ze3t _1q51ze3t _y4tize3t _bozgze3t _9v7aze3t _qc5o1p41 _z0ai1osq _18postnw _1hfk1j28 _aetrf705 _1peqidpf _11fnglyw _1ejjglyw _mizu1v1w _1ah3v77o _ra3xnqa1 _128mdkaa _4dave4h9 _v564ieh6 _t9ec1aqe _2rko1qll _14mj1qll _1bsb7vkz _4t3i7vkz _4tpu1f0r _ez1ykb7n _gcm1jer9 _eeh8kb7n _jlxit94y"
+                            href="#"
+                            style="--avatar-bg-color: var(--ds-surface, #FFFFFF); --avatar-box-shadow: 0 0 0 2px var(--ds-surface, #FFFFFF);"
                           >
                             <span
-                              aria-hidden="true"
-                              class="_1e0c1o8l _vchhusvi _1o9zidpf _vwz4kb7n _y4ti1igz _bozg1mb9 _12va1onz _jcxd1r8n"
-                              style="color: var(--ds-icon-subtle, #505258);"
+                              class="_1e0c1txw _1bsb1osq _4t3i1osq _bfhk7qp0 _w8l57vkz _17527vkz"
                             >
-                              <svg
-                                class="_1reo15vq _18m915vq _syaz1r31 _lcxvglyw _s7n4yfq0 _vc881r31 _1bsb1ejb _4t3i1ejb"
-                                fill="none"
-                                role="presentation"
-                                viewBox="-4 -4 24 24"
+                              <span
+                                aria-hidden="true"
+                                class="_1e0c1o8l _vchhusvi _1o9zidpf _vwz4kb7n _y4ti1igz _bozg1mb9 _12va1onz _jcxd1r8n"
+                                style="color: var(--ds-icon-subtle, #505258);"
                               >
-                                <path
-                                  clip-rule="evenodd"
-                                  d="M8 1.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5M4 4a4 4 0 1 1 8 0 4 4 0 0 1-8 0m-2 9a3.75 3.75 0 0 1 3.75-3.75h4.5A3.75 3.75 0 0 1 14 13v2h-1.5v-2a2.25 2.25 0 0 0-2.25-2.25h-4.5A2.25 2.25 0 0 0 3.5 13v2H2z"
-                                  fill="currentcolor"
-                                  fill-rule="evenodd"
-                                />
-                              </svg>
+                                <svg
+                                  class="_1reo15vq _18m915vq _syaz1r31 _lcxvglyw _s7n4yfq0 _vc881r31 _1bsb1ejb _4t3i1ejb"
+                                  fill="none"
+                                  role="presentation"
+                                  viewBox="-4 -4 24 24"
+                                >
+                                  <path
+                                    clip-rule="evenodd"
+                                    d="M8 1.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5M4 4a4 4 0 1 1 8 0 4 4 0 0 1-8 0m-2 9a3.75 3.75 0 0 1 3.75-3.75h4.5A3.75 3.75 0 0 1 14 13v2h-1.5v-2a2.25 2.25 0 0 0-2.25-2.25h-4.5A2.25 2.25 0 0 0 3.5 13v2H2z"
+                                    fill="currentcolor"
+                                    fill-rule="evenodd"
+                                  />
+                                </svg>
+                              </span>
                             </span>
-                          </span>
-                        </a>
+                          </a>
+                        </div>
                       </div>
                     </div>
                   </li>
                   <li
                     class="_6rthze3t _1pfhze3t _12l2x0bf _ahbqze3t"
                   >
-                    <div
-                      role="presentation"
-                    >
+                    <div>
                       <div
-                        class="_12ji1r31 _1qu2glyw _12y3idpf _1e0c1o8l _1bsb1ns9 _kqswh2mm"
-                        style="z-index: 4;"
+                        role="presentation"
                       >
-                        <a
-                          aria-label="User 2"
-                          class="_11q7cxp3 _vchh1ntv _16qs1nhn _19itglyw _12ji1r31 _1qu2glyw _12y31o36 _1reo15vq _18m915vq _1e0c1txw _kqswh2mm _4cvr1fhb _1bah1h6o _2lx21bp4 _80omtlke _6rthv77o _1pfhv77o _12l2v77o _ahbqv77o _85i5ze3t _1q51ze3t _y4tize3t _bozgze3t _9v7aze3t _qc5o1p41 _z0ai1osq _18postnw _1hfk1j28 _aetrf705 _1peqidpf _11fnglyw _1ejjglyw _mizu1v1w _1ah3v77o _ra3xnqa1 _128mdkaa _4dave4h9 _v564ieh6 _t9ec1aqe _2rko1qll _14mj1qll _1bsb7vkz _4t3i7vkz _4tpu1f0r _ez1ykb7n _gcm1jer9 _eeh8kb7n _jlxit94y"
-                          href="#"
-                          style="--avatar-bg-color: var(--ds-surface, #FFFFFF); --avatar-box-shadow: 0 0 0 2px var(--ds-surface, #FFFFFF);"
+                        <div
+                          class="_12ji1r31 _1qu2glyw _12y3idpf _1e0c1o8l _1bsb1ns9 _kqswh2mm"
+                          style="z-index: 4;"
                         >
-                          <span
-                            class="_1e0c1txw _1bsb1osq _4t3i1osq _bfhk7qp0 _w8l57vkz _17527vkz"
+                          <a
+                            aria-label="User 2"
+                            class="_11q7cxp3 _vchh1ntv _16qs1nhn _19itglyw _12ji1r31 _1qu2glyw _12y31o36 _1reo15vq _18m915vq _1e0c1txw _kqswh2mm _4cvr1fhb _1bah1h6o _2lx21bp4 _80omtlke _6rthv77o _1pfhv77o _12l2v77o _ahbqv77o _85i5ze3t _1q51ze3t _y4tize3t _bozgze3t _9v7aze3t _qc5o1p41 _z0ai1osq _18postnw _1hfk1j28 _aetrf705 _1peqidpf _11fnglyw _1ejjglyw _mizu1v1w _1ah3v77o _ra3xnqa1 _128mdkaa _4dave4h9 _v564ieh6 _t9ec1aqe _2rko1qll _14mj1qll _1bsb7vkz _4t3i7vkz _4tpu1f0r _ez1ykb7n _gcm1jer9 _eeh8kb7n _jlxit94y"
+                            href="#"
+                            style="--avatar-bg-color: var(--ds-surface, #FFFFFF); --avatar-box-shadow: 0 0 0 2px var(--ds-surface, #FFFFFF);"
                           >
                             <span
-                              aria-hidden="true"
-                              class="_1e0c1o8l _vchhusvi _1o9zidpf _vwz4kb7n _y4ti1igz _bozg1mb9 _12va1onz _jcxd1r8n"
-                              style="color: var(--ds-icon-subtle, #505258);"
+                              class="_1e0c1txw _1bsb1osq _4t3i1osq _bfhk7qp0 _w8l57vkz _17527vkz"
                             >
-                              <svg
-                                class="_1reo15vq _18m915vq _syaz1r31 _lcxvglyw _s7n4yfq0 _vc881r31 _1bsb1ejb _4t3i1ejb"
-                                fill="none"
-                                role="presentation"
-                                viewBox="-4 -4 24 24"
+                              <span
+                                aria-hidden="true"
+                                class="_1e0c1o8l _vchhusvi _1o9zidpf _vwz4kb7n _y4ti1igz _bozg1mb9 _12va1onz _jcxd1r8n"
+                                style="color: var(--ds-icon-subtle, #505258);"
                               >
-                                <path
-                                  clip-rule="evenodd"
-                                  d="M8 1.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5M4 4a4 4 0 1 1 8 0 4 4 0 0 1-8 0m-2 9a3.75 3.75 0 0 1 3.75-3.75h4.5A3.75 3.75 0 0 1 14 13v2h-1.5v-2a2.25 2.25 0 0 0-2.25-2.25h-4.5A2.25 2.25 0 0 0 3.5 13v2H2z"
-                                  fill="currentcolor"
-                                  fill-rule="evenodd"
-                                />
-                              </svg>
+                                <svg
+                                  class="_1reo15vq _18m915vq _syaz1r31 _lcxvglyw _s7n4yfq0 _vc881r31 _1bsb1ejb _4t3i1ejb"
+                                  fill="none"
+                                  role="presentation"
+                                  viewBox="-4 -4 24 24"
+                                >
+                                  <path
+                                    clip-rule="evenodd"
+                                    d="M8 1.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5M4 4a4 4 0 1 1 8 0 4 4 0 0 1-8 0m-2 9a3.75 3.75 0 0 1 3.75-3.75h4.5A3.75 3.75 0 0 1 14 13v2h-1.5v-2a2.25 2.25 0 0 0-2.25-2.25h-4.5A2.25 2.25 0 0 0 3.5 13v2H2z"
+                                    fill="currentcolor"
+                                    fill-rule="evenodd"
+                                  />
+                                </svg>
+                              </span>
                             </span>
-                          </span>
-                        </a>
+                          </a>
+                        </div>
                       </div>
                     </div>
                   </li>
