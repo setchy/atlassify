@@ -12,8 +12,7 @@ import { BitbucketIcon } from '@atlaskit/logo/bitbucket/icon';
 
 // Props handed to IconButton icon renderers (S6478-stable renderers below).
 type ButtonIconProps =
-  | Omit<IconProps, 'size'>
-  | Omit<NewIconProps, 'spacing' | 'size'>;
+  Omit<IconProps, 'size'> | Omit<NewIconProps, 'spacing' | 'size'>;
 
 import Modal, {
   ModalBody,

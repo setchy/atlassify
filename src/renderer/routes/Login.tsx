@@ -36,8 +36,7 @@ import {
 
 // Props handed to Button icon renderers.
 type ButtonIconProps =
-  | Omit<IconProps, 'size'>
-  | Omit<NewIconProps, 'spacing' | 'size'>;
+  Omit<IconProps, 'size'> | Omit<NewIconProps, 'spacing' | 'size'>;
 
 // Hoisted so its identity is stable across re-renders (S6478).
 function CreateTokenIcon(iconProps: ButtonIconProps) {

@@ -8,8 +8,7 @@ import type { ChevronIconType } from '../../types';
 
 // Props handed to IconButton icon renderers.
 type ButtonIconProps =
-  | Omit<IconProps, 'size'>
-  | Omit<NewIconProps, 'spacing' | 'size'>;
+  Omit<IconProps, 'size'> | Omit<NewIconProps, 'spacing' | 'size'>;
 
 function SmallChevronDownIcon(iconProps: ButtonIconProps) {
   return <ChevronDownIcon {...iconProps} size="small" />;

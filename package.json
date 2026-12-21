@@ -108,7 +108,7 @@
     "@atlaskit/toggle": "17.3.7",
     "@atlaskit/tokens": "20.17.0",
     "@atlaskit/tooltip": "24.4.11",
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@compiled/react": "2.0.0",
     "@compiled/vite-plugin": "2.1.0",
     "@discordapp/twemoji": "17.0.3",
