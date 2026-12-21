@@ -135,7 +135,7 @@ exports[`renderer/components/layout/AppLayout.tsx > should render itself & its c
                   <input
                     aria-labelledby="_r_6_"
                     checked=""
-                    class="_19pkidpf _2hwxidpf _otyridpf _18u0idpf _ca0qidpf _u5f3idpf _n3tdidpf _19bvidpf _19itglyw _tzy4idpf _nt751snc _49pcagmp _1hvw10yn"
+                    class="_19pkidpf _2hwxidpf _otyridpf _18u0idpf _ca0qidpf _u5f3idpf _n3tdidpf _19bvidpf _19itglyw _tzy4idpf _nt751r31 _49pcglyw _1hvw1o36"
                     data-testid="sidebar-toggle-unread-only--input"
                     id="toggle-unread-only"
                     name=""
