@@ -191,7 +191,7 @@ overrides:
   react-is: 19.3.1
   cross-spawn: 7.1.2
   got: 11.8.6
-  electron: 45.6.1
+  electron: 45.8.2
 
 importers:
 
@@ -202,14 +202,14 @@ importers:
         version: 5.4.4
       electron-menubar:
         specifier: 11.1.4
-        version: 11.1.4(electron@45.6.1(supports-color@11.0.0))
+        version: 11.1.4(electron@45.8.2(supports-color@11.0.0))
       electron-updater:
         specifier: 6.8.11
         version: 6.8.11(supports-color@11.0.0)
     devDependencies:
       '@aptabase/electron':
         specifier: 0.3.1
-        version: 0.3.1(electron@45.6.1(supports-color@11.0.0))
+        version: 0.3.1(electron@45.8.2(supports-color@11.0.0))
       '@atlaskit/avatar':
         specifier: 31.0.6
         version: 31.0.6(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
@@ -364,8 +364,8 @@ importers:
         specifier: 4.4.0
         version: 4.4.0
       electron:
-        specifier: 45.6.1
-        version: 45.6.1(supports-color@11.0.0)
+        specifier: 45.8.2
+        version: 45.8.2(supports-color@11.0.0)
       electron-builder:
         specifier: 26.18.0
         version: 26.18.0(electron-builder-squirrel-windows@26.18.0)(supports-color@11.0.0)
@@ -438,7 +438,7 @@ packages:
   '@aptabase/electron@0.3.1':
     resolution: {integrity: sha512-FECaGsjuoQu70F+M6V1evdgLP7yaq/sne9fC60AZZ6B9RsCDlxFBnJzdq3+xevHlUx6AB5o9ygUhQ+ONT9EqiA==}
     peerDependencies:
-      electron: 45.6.1
+      electron: 45.8.2
 
   '@ardatan/relay-compiler@13.0.5':
     resolution: {integrity: sha512-WSQFd7ijDoswCbxkCkqnagtQiZmS0aDGPO9FsBN2F9lq5Uw50gom2qQHIVvjSIzZdYrjBBp6M4AeGq4NIe2Q1w==}
@@ -3403,7 +3403,7 @@ packages:
   electron-menubar@11.1.4:
     resolution: {integrity: sha512-Zb91GlBEe49qkcFxcKsE62nQ2QhgkULmBeHavMLeldDIZ+ZuFn4+1YQaa1BA6NZ7joXQydMA1F4xyj1AxGsI0g==}
     peerDependencies:
-      electron: 45.6.1
+      electron: 45.8.2
 
   electron-publish@26.18.0:
     resolution: {integrity: sha512-MagnqaZSALSWjcdKu5HEVhYUZD/2BDL3q7XzrqWwub6gf/UfD3ItMgmthVDv9w5y9E0gH1C3JWqKaXwf6f4ROg==}
@@ -3418,8 +3418,8 @@ packages:
     resolution: {integrity: sha512-bO3y10YikuUwUuDUQRM4KfwNkKhnpVO7IPdbsrejwN9/AABJzzTQ4GeHwyzNSrVO+tEH3/Np255a3sVZpZDjvg==}
     engines: {node: '>=8.0.0'}
 
-  electron@45.6.1:
-    resolution: {integrity: sha512-HgOQLBBGC7adDbgrU/d75XczdR/MFledQootE+nLeXieizOCKaY32LmSb5yzz8MD7R4ILv8FF4ygkl8YmXk8Lw==}
+  electron@45.8.2:
+    resolution: {integrity: sha512-m8Nk0X0bvjDBzMiFaOAW55ZuL/Bd8E76RpWfKCLDnQSNck+pVjAVybLfSAd5ju6boPpZsetOKpTs/7/RND9mTQ==}
     engines: {node: '>= 22.12.0'}
     hasBin: true
 
@@ -5720,9 +5720,9 @@ snapshots:
 
   '@adobe/css-tools@4.5.0': {}
 
-  '@aptabase/electron@0.3.1(electron@45.6.1(supports-color@11.0.0))':
+  '@aptabase/electron@0.3.1(electron@45.8.2(supports-color@11.0.0))':
     dependencies:
-      electron: 45.6.1(supports-color@11.0.0)
+      electron: 45.8.2(supports-color@11.0.0)
 
   '@ardatan/relay-compiler@13.0.5(graphql@17.1.0)':
     dependencies:
@@ -9224,9 +9224,9 @@ snapshots:
 
   electron-log@5.4.4: {}
 
-  electron-menubar@11.1.4(electron@45.6.1(supports-color@11.0.0)):
+  electron-menubar@11.1.4(electron@45.8.2(supports-color@11.0.0)):
     dependencies:
-      electron: 45.6.1(supports-color@11.0.0)
+      electron: 45.8.2(supports-color@11.0.0)
 
   electron-publish@26.18.0(supports-color@11.0.0):
     dependencies:
@@ -9269,7 +9269,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  electron@45.6.1(supports-color@11.0.0):
+  electron@45.8.2(supports-color@11.0.0):
     dependencies:
       '@electron-internal/extract-zip': 1.0.11
       '@electron/get': 5.1.1(supports-color@11.0.0)
@@ -10612,7 +10612,7 @@ snapshots:
   react-devtools@8.0.0(supports-color@11.0.0):
     dependencies:
       cross-spawn: 7.1.2
-      electron: 45.6.1(supports-color@11.0.0)
+      electron: 45.8.2(supports-color@11.0.0)
       internal-ip: 6.2.0
       minimist: 1.2.8
       react-devtools-core: 8.0.0
