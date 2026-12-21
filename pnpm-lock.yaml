@@ -259,8 +259,8 @@ importers:
         specifier: 10.2.8
         version: 10.2.8(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/select':
-        specifier: 23.3.6
-        version: 23.3.6(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+        specifier: 23.3.12
+        version: 23.3.12(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/spinner':
         specifier: 20.4.5
         version: 20.4.5(react@19.3.1)(supports-color@11.0.0)
@@ -651,8 +651,8 @@ packages:
     peerDependencies:
       react: ^18.2.0
 
-  '@atlaskit/select@23.3.6':
-    resolution: {integrity: sha512-FzJn4jl0snpAmYi+nnBAxpzB5Ci9r31z0Ewos4N+20MlF9AXSYXIk2IXjIYujEFBu3y+KDpZigffuExO08hpyQ==}
+  '@atlaskit/select@23.3.12':
+    resolution: {integrity: sha512-5NFvNN+OOTne+85P5I0Gq5G1x0tRrw1EKV8tsgAkJFo0fCJ1wDTsCk4sIWe0MD6KRO1iFV6EikfIWQ1m5G06/g==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
       react-dom: ^18.2.0 || ^19.0.0
@@ -6313,7 +6313,7 @@ snapshots:
       react: 19.3.1
       uuid: 11.1.1
 
-  '@atlaskit/select@23.3.6(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
+  '@atlaskit/select@23.3.12(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
@@ -6321,12 +6321,12 @@ snapshots:
       '@atlaskit/layering': 6.1.1(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/popper': 9.4.15(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
-      '@atlaskit/primitives': 23.0.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/primitives': 23.2.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/react-select': 4.13.9(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/theme': 28.2.7(react@19.3.1)(supports-color@11.0.0)
-      '@atlaskit/tokens': 20.15.0(react@19.3.1)(supports-color@11.0.0)
-      '@atlaskit/top-layer': 8.4.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/top-layer': 9.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/visually-hidden': 4.4.0(react@19.3.1)
       '@babel/runtime': 7.29.20
       '@compiled/react': 2.0.0(react@19.3.1)
