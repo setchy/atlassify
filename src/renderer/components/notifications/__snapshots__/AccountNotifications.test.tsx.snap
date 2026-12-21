@@ -1092,27 +1092,29 @@ exports[`renderer/components/notifications/AccountNotifications.tsx > account vi
                               <li
                                 class="_6rthze3t _1pfhze3t _12l2x0bf _ahbqze3t"
                               >
-                                <div
-                                  role="presentation"
-                                >
+                                <div>
                                   <div
-                                    class="_12ji1r31 _1qu2glyw _12y3idpf _1e0c1o8l _1bsb1ns9 _kqswh2mm"
-                                    style="z-index: 5;"
+                                    role="presentation"
                                   >
-                                    <a
-                                      aria-label="atlassify-app"
-                                      class="_11q7cxp3 _vchh1ntv _16qs1nhn _19itglyw _12ji1r31 _1qu2glyw _12y31o36 _1reo15vq _18m915vq _1e0c1txw _kqswh2mm _4cvr1fhb _1bah1h6o _2lx21bp4 _80omtlke _6rthv77o _1pfhv77o _12l2v77o _ahbqv77o _85i5ze3t _1q51ze3t _y4tize3t _bozgze3t _9v7aze3t _qc5o1p41 _z0ai1osq _18postnw _1hfk1j28 _aetrf705 _1peqidpf _11fnglyw _1ejjglyw _mizu1v1w _1ah3v77o _ra3xnqa1 _128mdkaa _4dave4h9 _v564ieh6 _t9ec1aqe _2rko1qll _14mj1qll _1bsb7vkz _4t3i7vkz _4tpu1f0r _ez1ykb7n _gcm1jer9 _eeh8kb7n _jlxit94y"
-                                      href="#"
-                                      style="--avatar-bg-color: var(--ds-surface, #FFFFFF); --avatar-box-shadow: 0 0 0 2px var(--ds-surface, #FFFFFF);"
+                                    <div
+                                      class="_12ji1r31 _1qu2glyw _12y3idpf _1e0c1o8l _1bsb1ns9 _kqswh2mm"
+                                      style="z-index: 5;"
                                     >
-                                      <img
-                                        alt="atlassify-app"
-                                        class="_16jlkb7n _1o9zkb7n _i0dl1osq _1e0c1txw _1bsb1osq _4t3i1osq _2rko1rr0"
-                                        data-ssr-placeholder-ignored="true"
-                                        data-vc="avatar-image"
-                                        src="https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/123"
-                                      />
-                                    </a>
+                                      <a
+                                        aria-label="atlassify-app"
+                                        class="_11q7cxp3 _vchh1ntv _16qs1nhn _19itglyw _12ji1r31 _1qu2glyw _12y31o36 _1reo15vq _18m915vq _1e0c1txw _kqswh2mm _4cvr1fhb _1bah1h6o _2lx21bp4 _80omtlke _6rthv77o _1pfhv77o _12l2v77o _ahbqv77o _85i5ze3t _1q51ze3t _y4tize3t _bozgze3t _9v7aze3t _qc5o1p41 _z0ai1osq _18postnw _1hfk1j28 _aetrf705 _1peqidpf _11fnglyw _1ejjglyw _mizu1v1w _1ah3v77o _ra3xnqa1 _128mdkaa _4dave4h9 _v564ieh6 _t9ec1aqe _2rko1qll _14mj1qll _1bsb7vkz _4t3i7vkz _4tpu1f0r _ez1ykb7n _gcm1jer9 _eeh8kb7n _jlxit94y"
+                                        href="#"
+                                        style="--avatar-bg-color: var(--ds-surface, #FFFFFF); --avatar-box-shadow: 0 0 0 2px var(--ds-surface, #FFFFFF);"
+                                      >
+                                        <img
+                                          alt="atlassify-app"
+                                          class="_16jlkb7n _1o9zkb7n _i0dl1osq _1e0c1txw _1bsb1osq _4t3i1osq _2rko1rr0"
+                                          data-ssr-placeholder-ignored="true"
+                                          data-vc="avatar-image"
+                                          src="https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/123"
+                                        />
+                                      </a>
+                                    </div>
                                   </div>
                                 </div>
                               </li>
@@ -1851,27 +1853,29 @@ exports[`renderer/components/notifications/AccountNotifications.tsx > account vi
                               <li
                                 class="_6rthze3t _1pfhze3t _12l2x0bf _ahbqze3t"
                               >
-                                <div
-                                  role="presentation"
-                                >
+                                <div>
                                   <div
-                                    class="_12ji1r31 _1qu2glyw _12y3idpf _1e0c1o8l _1bsb1ns9 _kqswh2mm"
-                                    style="z-index: 5;"
+                                    role="presentation"
                                   >
-                                    <a
-                                      aria-label="atlassify-app"
-                                      class="_11q7cxp3 _vchh1ntv _16qs1nhn _19itglyw _12ji1r31 _1qu2glyw _12y31o36 _1reo15vq _18m915vq _1e0c1txw _kqswh2mm _4cvr1fhb _1bah1h6o _2lx21bp4 _80omtlke _6rthv77o _1pfhv77o _12l2v77o _ahbqv77o _85i5ze3t _1q51ze3t _y4tize3t _bozgze3t _9v7aze3t _qc5o1p41 _z0ai1osq _18postnw _1hfk1j28 _aetrf705 _1peqidpf _11fnglyw _1ejjglyw _mizu1v1w _1ah3v77o _ra3xnqa1 _128mdkaa _4dave4h9 _v564ieh6 _t9ec1aqe _2rko1qll _14mj1qll _1bsb7vkz _4t3i7vkz _4tpu1f0r _ez1ykb7n _gcm1jer9 _eeh8kb7n _jlxit94y"
-                                      href="#"
-                                      style="--avatar-bg-color: var(--ds-surface, #FFFFFF); --avatar-box-shadow: 0 0 0 2px var(--ds-surface, #FFFFFF);"
+                                    <div
+                                      class="_12ji1r31 _1qu2glyw _12y3idpf _1e0c1o8l _1bsb1ns9 _kqswh2mm"
+                                      style="z-index: 5;"
                                     >
-                                      <img
-                                        alt="atlassify-app"
-                                        class="_16jlkb7n _1o9zkb7n _i0dl1osq _1e0c1txw _1bsb1osq _4t3i1osq _2rko1rr0"
-                                        data-ssr-placeholder-ignored="true"
-                                        data-vc="avatar-image"
-                                        src="https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/123"
-                                      />
-                                    </a>
+                                      <a
+                                        aria-label="atlassify-app"
+                                        class="_11q7cxp3 _vchh1ntv _16qs1nhn _19itglyw _12ji1r31 _1qu2glyw _12y31o36 _1reo15vq _18m915vq _1e0c1txw _kqswh2mm _4cvr1fhb _1bah1h6o _2lx21bp4 _80omtlke _6rthv77o _1pfhv77o _12l2v77o _ahbqv77o _85i5ze3t _1q51ze3t _y4tize3t _bozgze3t _9v7aze3t _qc5o1p41 _z0ai1osq _18postnw _1hfk1j28 _aetrf705 _1peqidpf _11fnglyw _1ejjglyw _mizu1v1w _1ah3v77o _ra3xnqa1 _128mdkaa _4dave4h9 _v564ieh6 _t9ec1aqe _2rko1qll _14mj1qll _1bsb7vkz _4t3i7vkz _4tpu1f0r _ez1ykb7n _gcm1jer9 _eeh8kb7n _jlxit94y"
+                                        href="#"
+                                        style="--avatar-bg-color: var(--ds-surface, #FFFFFF); --avatar-box-shadow: 0 0 0 2px var(--ds-surface, #FFFFFF);"
+                                      >
+                                        <img
+                                          alt="atlassify-app"
+                                          class="_16jlkb7n _1o9zkb7n _i0dl1osq _1e0c1txw _1bsb1osq _4t3i1osq _2rko1rr0"
+                                          data-ssr-placeholder-ignored="true"
+                                          data-vc="avatar-image"
+                                          src="https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/123"
+                                        />
+                                      </a>
+                                    </div>
                                   </div>
                                 </div>
                               </li>
