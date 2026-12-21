@@ -106,7 +106,7 @@
     "@atlaskit/tag-group": "13.4.3",
     "@atlaskit/textfield": "11.0.1",
     "@atlaskit/toggle": "17.3.7",
-    "@atlaskit/tokens": "20.15.0",
+    "@atlaskit/tokens": "20.17.0",
     "@atlaskit/tooltip": "24.4.11",
     "@biomejs/biome": "2.6.10",
     "@compiled/react": "2.0.0",
