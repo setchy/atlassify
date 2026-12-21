@@ -291,11 +291,7 @@ export interface AtlassifyErrorAction {
  * The different types of errors which may be encountered.
  */
 export type ErrorType =
-  | 'BAD_CREDENTIALS'
-  | 'BAD_REQUEST'
-  | 'NETWORK'
-  | 'OFFLINE'
-  | 'UNKNOWN';
+  'BAD_CREDENTIALS' | 'BAD_REQUEST' | 'NETWORK' | 'OFFLINE' | 'UNKNOWN';
 
 /**
  * The direction of a chevron icon used in a header accordion.

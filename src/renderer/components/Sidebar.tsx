@@ -13,8 +13,7 @@ import type { IconProps, NewIconProps } from '@atlaskit/icon/types';
 
 // Props handed to IconButton/Button icon renderers (S6478-stable renderers below).
 type ButtonIconProps =
-  | Omit<IconProps, 'size'>
-  | Omit<NewIconProps, 'spacing' | 'size'>;
+  Omit<IconProps, 'size'> | Omit<NewIconProps, 'spacing' | 'size'>;
 
 import { Box, Stack } from '@atlaskit/primitives';
 import Spinner from '@atlaskit/spinner';
