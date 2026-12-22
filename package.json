@@ -150,7 +150,7 @@
     "react-router-dom": "7.18.8",
     "rimraf": "6.1.5",
     "tailwindcss": "4.3.5",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vite": "8.4.4",
     "vite-plugin-checker": "1.1.0",
     "vite-plugin-electron": "1.2.0",
