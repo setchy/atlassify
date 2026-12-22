@@ -9,7 +9,7 @@ allowBuilds:
   unrs-resolver: true
 catalog:
   electron: '45.8.2'
-  vite-plus: 1.11.0
+  vite-plus: 1.11.1
 minimumReleaseAgeExclude:
   - electron-menubar
 overrides:
