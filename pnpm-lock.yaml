@@ -265,8 +265,8 @@ importers:
         specifier: 20.4.5
         version: 20.4.5(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/tag':
-        specifier: 17.3.0
-        version: 17.3.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+        specifier: 17.3.1
+        version: 17.3.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/tag-group':
         specifier: 13.4.3
         version: 13.4.3(react@19.3.1)(supports-color@11.0.0)
@@ -667,8 +667,8 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/tag@17.3.0':
-    resolution: {integrity: sha512-0eYVC22WiQszXD7Uyg0zZXu4by77/dENbGbfKRtZQcu9TKrqPTh/RwFk0x535Rm2mO+VPpFd8xwaKCxG/xXI3w==}
+  '@atlaskit/tag@17.3.1':
+    resolution: {integrity: sha512-A/Hpa6zwKYr91kuMIveqHYCxYJakWlVUhxzNR2+A8SpsqMZBiWAokGtLPoUhy1qRw+4kRcyV7XpfU8oJyHnOSA==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
@@ -968,6 +968,11 @@ packages:
 
   '@compiled/react@2.0.0':
     resolution: {integrity: sha512-dYLzz9K1tlDklC9/00c0b0HdyL3JPYyW42CwiPPrufS083ZKd6kgq6wfyh6M2VvsoVVQWl+e1Zag4qS+lO2yYA==}
+    peerDependencies:
+      react: '>=18.0.0'
+
+  '@compiled/react@2.1.1':
+    resolution: {integrity: sha512-+eEznF+ynA1gOrlXO2LDpMRnuzKK4IkqlJwOtzX8NVlBiwta/NpNiFYDLwfZtCUTZp458yhFHWcD3PcndpN8uw==}
     peerDependencies:
       react: '>=18.0.0'
 
@@ -6237,7 +6242,7 @@ snapshots:
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/primitives': 23.2.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/spinner': 20.4.5(react@19.3.1)(supports-color@11.0.0)
-      '@atlaskit/tag': 17.3.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/tag': 17.3.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/top-layer': 9.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
@@ -6329,7 +6334,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@atlaskit/tag@17.3.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
+  '@atlaskit/tag@17.3.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@atlaskit/avatar': 31.0.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
@@ -6346,7 +6351,7 @@ snapshots:
       '@atlaskit/teams-avatar': 4.3.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
@@ -6786,6 +6791,11 @@ snapshots:
       react: 19.3.1
 
   '@compiled/react@2.0.0(react@19.3.1)':
+    dependencies:
+      csstype: 3.2.4
+      react: 19.3.1
+
+  '@compiled/react@2.1.1(react@19.3.1)':
     dependencies:
       csstype: 3.2.4
       react: 19.3.1
