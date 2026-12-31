@@ -226,8 +226,8 @@ importers:
         specifier: 19.3.5
         version: 19.3.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/css':
-        specifier: 1.1.12
-        version: 1.1.12(react@19.3.1)(supports-color@11.0.0)
+        specifier: 1.1.13
+        version: 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/css-reset':
         specifier: 8.4.11
         version: 8.4.11(react@19.3.1)(supports-color@11.0.0)
@@ -506,8 +506,8 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
-  '@atlaskit/css@1.1.12':
-    resolution: {integrity: sha512-6Mx4wvhFU+eoOnXYzta5w/AzXWbY9ve64MaDxiZ8f5tp28IVDdTF5d7t7Gv3isCV3kpePuEUg0Gpu504BKeriQ==}
+  '@atlaskit/css@1.1.13':
+    resolution: {integrity: sha512-pKfDHcOLyCRCtvJ1eylUZQjjSKd1pxFgaOmzsVt69h3JErOvAvkyWrtm4rvDV4lSSHGJ1GmLfPA+CONK4PEctQ==}
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
@@ -5722,7 +5722,7 @@ snapshots:
   '@atlaskit/app-provider@8.3.1(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/browser-apis': 1.2.0(react@19.3.1)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
@@ -5740,7 +5740,7 @@ snapshots:
   '@atlaskit/avatar-group@14.4.20(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/avatar': 31.0.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/menu': 11.2.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/motion': 10.0.6(react@19.3.1)(supports-color@11.0.0)
@@ -5762,7 +5762,7 @@ snapshots:
   '@atlaskit/avatar@31.0.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/icon': 38.5.1(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/platform-feature-experiments': 0.4.0(react@19.3.1)
@@ -5795,7 +5795,7 @@ snapshots:
   '@atlaskit/blanket@16.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/theme': 28.2.7(react@19.3.1)(supports-color@11.0.0)
@@ -5815,7 +5815,7 @@ snapshots:
   '@atlaskit/button@25.8.6(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/focus-ring': 6.0.0(@types/react@19.3.4)(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/icon': 38.5.1(react@19.3.1)(supports-color@11.0.0)
@@ -5840,7 +5840,7 @@ snapshots:
   '@atlaskit/checkbox@19.3.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
@@ -5860,7 +5860,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@atlaskit/css@1.1.12(react@19.3.1)(supports-color@11.0.0)':
+  '@atlaskit/css@1.1.13(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
@@ -5905,7 +5905,7 @@ snapshots:
 
   '@atlaskit/form@18.3.9(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/heading': 8.0.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/icon': 38.5.1(react@19.3.1)(supports-color@11.0.0)
@@ -5995,7 +5995,7 @@ snapshots:
 
   '@atlaskit/link@5.1.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/primitives': 23.2.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
@@ -6010,7 +6010,7 @@ snapshots:
 
   '@atlaskit/logo@23.4.1(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
@@ -6026,7 +6026,7 @@ snapshots:
     dependencies:
       '@atlaskit/analytics-next': 12.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@atlaskit/badge': 22.0.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/icon': 38.5.1(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/motion': 10.0.6(react@19.3.1)(supports-color@11.0.0)
@@ -6047,7 +6047,7 @@ snapshots:
   '@atlaskit/menu@11.2.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/app-provider': 8.3.1(react@19.3.1)(supports-color@11.0.0)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/interaction-context': 4.3.1(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/primitives': 23.2.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
@@ -6066,7 +6066,7 @@ snapshots:
       '@atlaskit/analytics-next': 12.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@atlaskit/blanket': 16.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/button': 25.8.6(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/icon': 38.5.1(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/layering': 6.1.1(react@19.3.1)
@@ -6093,7 +6093,7 @@ snapshots:
   '@atlaskit/motion@10.0.6(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/browser-apis': 1.2.0(react@19.3.1)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
@@ -6139,7 +6139,7 @@ snapshots:
 
   '@atlaskit/popup@11.1.5(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/layering': 6.1.1(react@19.3.1)
       '@atlaskit/motion': 10.0.6(react@19.3.1)(supports-color@11.0.0)
@@ -6184,7 +6184,7 @@ snapshots:
     dependencies:
       '@atlaskit/analytics-next': 12.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@atlaskit/app-provider': 8.3.1(react@19.3.1)(supports-color@11.0.0)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/interaction-context': 4.3.1(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
@@ -6206,7 +6206,7 @@ snapshots:
   '@atlaskit/radio@10.2.8(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
@@ -6229,7 +6229,7 @@ snapshots:
   '@atlaskit/react-select@4.13.9(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/browser-apis': 1.2.0(react@19.3.1)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/icon': 38.5.1(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/layering': 6.1.1(react@19.3.1)
@@ -6333,7 +6333,7 @@ snapshots:
     dependencies:
       '@atlaskit/analytics-next': 12.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@atlaskit/avatar': 31.0.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/icon': 38.5.1(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/link': 5.1.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
@@ -6356,7 +6356,7 @@ snapshots:
   '@atlaskit/teams-avatar@4.3.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/avatar': 31.0.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/primitives': 23.2.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
@@ -6407,7 +6407,7 @@ snapshots:
   '@atlaskit/toggle@17.3.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/analytics-next': 12.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/icon': 38.5.1(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
@@ -6462,7 +6462,7 @@ snapshots:
   '@atlaskit/top-layer@9.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@atlaskit/browser-apis': 1.2.0(react@19.3.1)
-      '@atlaskit/css': 1.1.12(react@19.3.1)(supports-color@11.0.0)
+      '@atlaskit/css': 1.1.13(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/ds-lib': 9.0.1(react@19.3.1)
       '@atlaskit/platform-feature-flags': 2.2.2(react@19.3.1)
       '@atlaskit/pragmatic-drag-and-drop': 4.0.1
