@@ -289,8 +289,8 @@ importers:
         specifier: 2.0.0
         version: 2.0.0(react@19.3.1)
       '@compiled/vite-plugin':
-        specifier: 2.1.0
-        version: 2.1.0(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: 2.1.1
+        version: 2.1.1(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       '@discordapp/twemoji':
         specifier: 17.0.3
         version: 17.0.3
@@ -948,18 +948,18 @@ packages:
   '@blazediff/core@1.10.0':
     resolution: {integrity: sha512-AOQff0zgR7cGsZL+4E7hVkmujoPUpm0J9xzWGWZj5wCjd3gmxESXAPfKyuzs93VdpQNFhHlBhfOjrcZ+XTERtQ==}
 
-  '@compiled/babel-plugin-strip-runtime@3.0.3':
-    resolution: {integrity: sha512-/zwLVTVQMO8vyh4uWZT2r/kK40NCktMrnRGJ9bs5/zr1sVOsm5SKWSJPf1J0SiyAfUf/KrEOrFLdYnTXA9qvuA==}
+  '@compiled/babel-plugin-strip-runtime@4.0.0':
+    resolution: {integrity: sha512-cF1zQJMd6X8XatyKj2vCmTKd1hJiogeWO8PsWeuKb/MEZAxvZ0vflv+heP+uKAEwfarNI9gLfvp+QdezuI6kIw==}
 
-  '@compiled/babel-plugin@3.0.4':
-    resolution: {integrity: sha512-w68PPx3VqBz61x9friu+F2hfV7iCu2uMAlteaXS+5rm+2v6rkKIb5s0fPggHpt7T2R8pK8vgd1wzz4z86Zap0w==}
+  '@compiled/babel-plugin@4.0.0':
+    resolution: {integrity: sha512-4sdg5WviIfy4CF1XIPETXFMuzWsByOZWg6nheZAX6WA1dPJxwlqBc/UdOFNkJGPGU1ecdhwMfF5NALsN7yEBdQ==}
     peerDependencies:
-      '@compiled/react': '>=2.0.0'
+      '@compiled/react': '>=2.1.0'
 
-  '@compiled/css@3.1.2':
-    resolution: {integrity: sha512-hdaCEYGhkeASME8zkgVUsn9qF6PsVLcQJf1vRKDNG4qJ4wVKm25+1q4mCaXhH2S37GeOGdM8gmVWVtKnwIBSQQ==}
+  '@compiled/css@4.0.0':
+    resolution: {integrity: sha512-1C8gMs6OrBMAa4i87vdmRCRBmWm39H1tKPbVj4mhp7ak4+IVlDa4L9iHDcVnpj5sgcLNPoTJwVaeKxchwZaUcg==}
     peerDependencies:
-      '@compiled/react': '>=2.0.0'
+      '@compiled/react': '>=2.1.0'
 
   '@compiled/react@1.0.2':
     resolution: {integrity: sha512-xGOChqGDvoJON+1QOgV4cYmy1W3oonJw43TQ7KR8TuPTlIAHuFBgfckmyMPG4WppF0FYem518LZknySU0uQhlg==}
@@ -974,8 +974,8 @@ packages:
   '@compiled/utils@0.14.0':
     resolution: {integrity: sha512-WngOT+6F8odtp5Sz5FxQbJGCm61wsIHdqaMHit7TwYq9rbreBDk/eGka+mhanczzaX5q9GxlG8+yZEQ5qrv82g==}
 
-  '@compiled/vite-plugin@2.1.0':
-    resolution: {integrity: sha512-lKCalMDvJyNn6GQ7owQ6c5j9kRfQWooIig94W7EBBsiGGmKVqda3OgBJjAU1Y7X0giMYXfSYIABgg3cUoWgTDg==}
+  '@compiled/vite-plugin@2.1.1':
+    resolution: {integrity: sha512-8QyRwme5IjtIlL38mRIgA+P0mTLCGdmo/llLjGacwVJ2DB0NpeOyzROv34+k3oJsFGdigGBClz3Z0PQBGfcnuw==}
     peerDependencies:
       vite: '>= 4.0.0'
 
@@ -6736,20 +6736,20 @@ snapshots:
 
   '@blazediff/core@1.10.0': {}
 
-  '@compiled/babel-plugin-strip-runtime@3.0.3(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)':
+  '@compiled/babel-plugin-strip-runtime@4.0.0(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@11.0.0)
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/template': 7.29.17
       '@babel/traverse': 7.29.20(supports-color@11.0.0)
       '@babel/types': 7.29.20
-      '@compiled/css': 3.1.2(@compiled/react@2.0.0(react@19.3.1))
+      '@compiled/css': 4.0.0(@compiled/react@2.0.0(react@19.3.1))
       '@compiled/utils': 0.14.0
     transitivePeerDependencies:
       - '@compiled/react'
       - supports-color
 
-  '@compiled/babel-plugin@3.0.4(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)':
+  '@compiled/babel-plugin@4.0.0(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@11.0.0)
       '@babel/generator': 7.29.21
@@ -6760,7 +6760,7 @@ snapshots:
       '@babel/template': 7.29.17
       '@babel/traverse': 7.29.20(supports-color@11.0.0)
       '@babel/types': 7.29.20
-      '@compiled/css': 3.1.2(@compiled/react@2.0.0(react@19.3.1))
+      '@compiled/css': 4.0.0(@compiled/react@2.0.0(react@19.3.1))
       '@compiled/react': 2.0.0(react@19.3.1)
       '@compiled/utils': 0.14.0
       '@emotion/is-prop-valid': 1.4.0
@@ -6768,7 +6768,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@compiled/css@3.1.2(@compiled/react@2.0.0(react@19.3.1))':
+  '@compiled/css@4.0.0(@compiled/react@2.0.0(react@19.3.1))':
     dependencies:
       '@compiled/react': 2.0.0(react@19.3.1)
       '@compiled/utils': 0.14.0
@@ -6795,13 +6795,13 @@ snapshots:
       convert-source-map: 2.0.0
       source-map: 0.7.6
 
-  '@compiled/vite-plugin@2.1.0(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))':
+  '@compiled/vite-plugin@2.1.1(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@babel/core': 7.29.21(supports-color@11.0.0)
       '@babel/parser': 7.29.21
-      '@compiled/babel-plugin': 3.0.4(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)
-      '@compiled/babel-plugin-strip-runtime': 3.0.3(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)
-      '@compiled/css': 3.1.2(@compiled/react@2.0.0(react@19.3.1))
+      '@compiled/babel-plugin': 4.0.0(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)
+      '@compiled/babel-plugin-strip-runtime': 4.0.0(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)
+      '@compiled/css': 4.0.0(@compiled/react@2.0.0(react@19.3.1))
       '@compiled/utils': 0.14.0
       enhanced-resolve: 5.27.3
       vite: 8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
