@@ -27,4 +27,4 @@ Atlassify includes keyboard shortcuts for common actions, listed under **Setting
 - `Enter` — expand notification
 - `a` — change read state
 
-You can also set a global shortcut to show or hide Atlassify from **Settings → System → Enable keyboard shortcut** (default `Cmd/Ctrl + Shift + G`).
+You can also set a global shortcut to show or hide Atlassify from **Settings → System → Enable keyboard shortcut** (default `Cmd/Ctrl + Shift + Alt + A`).
