@@ -1,5 +1,41 @@
 # Changelog
 
+## [3.17.7](https://github.com/setchy/atlassify/compare/v3.17.6...v3.17.7) (2027-01-01)
+
+
+### 📦 Dependency Updates (Core)
+
+* **deps-core:** update @atlaskit/avatar to v31.0.10 ([#4270](https://github.com/setchy/atlassify/issues/4270)) ([@renovate](https://github.com/renovate)[bot]) ([974dd92](https://github.com/setchy/atlassify/commit/974dd92235ca9b037a52adad6838ac1dca0c8804))
+* **deps-core:** update @atlaskit/button to v25.8.7 ([#4271](https://github.com/setchy/atlassify/issues/4271)) ([@renovate](https://github.com/renovate)[bot]) ([3845cea](https://github.com/setchy/atlassify/commit/3845ceac3f22fc55552f8501aa7284e87dd3ba30))
+* **deps-core:** update @atlaskit/checkbox to v19.3.6 ([#4272](https://github.com/setchy/atlassify/issues/4272)) ([@renovate](https://github.com/renovate)[bot]) ([c5679c2](https://github.com/setchy/atlassify/commit/c5679c2b53f5b25eb9a56889e154a1b8206edfc2))
+* **deps-core:** update @atlaskit/css to v1.1.13 ([#4273](https://github.com/setchy/atlassify/issues/4273)) ([@renovate](https://github.com/renovate)[bot]) ([009b86f](https://github.com/setchy/atlassify/commit/009b86f42e15e6a43f2af2d622aec7ebb51705bb))
+* **deps-core:** update @atlaskit/primitives to v23.2.3 ([#4274](https://github.com/setchy/atlassify/issues/4274)) ([@renovate](https://github.com/renovate)[bot]) ([33d07ef](https://github.com/setchy/atlassify/commit/33d07ef1a6cf78a53d500ce5fb5ac474998a6219))
+* **deps-core:** update @atlaskit/tag to v17.3.1 ([#4275](https://github.com/setchy/atlassify/issues/4275)) ([@renovate](https://github.com/renovate)[bot]) ([742c161](https://github.com/setchy/atlassify/commit/742c16179428acf09e64daa7593d99de10d5a32f))
+* **deps-core:** update @tanstack/react-query to v5.109.0 ([#4286](https://github.com/setchy/atlassify/issues/4286)) ([@renovate](https://github.com/renovate)[bot]) ([d3d0482](https://github.com/setchy/atlassify/commit/d3d0482ecd7e33f4af6c527850f464d2923decf1))
+
+
+### 📦 Dependency Updates (Other)
+
+* **deps:** update @biomejs/biome to v2.6.12 ([#4276](https://github.com/setchy/atlassify/issues/4276)) ([@renovate](https://github.com/renovate)[bot]) ([8a0c031](https://github.com/setchy/atlassify/commit/8a0c031adb8aa3cb7b3b703dcc2712439d597df8))
+* **deps:** update @compiled/react to v2.1.1 ([#4295](https://github.com/setchy/atlassify/issues/4295)) ([@renovate](https://github.com/renovate)[bot]) ([560fbb3](https://github.com/setchy/atlassify/commit/560fbb3c3301bc73334ab138aa5244858195759c))
+* **deps:** update @compiled/vite-plugin to v2.1.1 ([#4277](https://github.com/setchy/atlassify/issues/4277)) ([@renovate](https://github.com/renovate)[bot]) ([bd5ca1a](https://github.com/setchy/atlassify/commit/bd5ca1a3464eb2741b0c143cf3bb4698d7e0083f))
+* **deps:** update @vitejs/plugin-react to v6.4.0 ([#4287](https://github.com/setchy/atlassify/issues/4287)) ([@renovate](https://github.com/renovate)[bot]) ([214c8b2](https://github.com/setchy/atlassify/commit/214c8b26d3f70cc080b0197d16114fa27882807e))
+* **deps:** update amannn/action-semantic-pull-request action to v6.1.5 ([#4279](https://github.com/setchy/atlassify/issues/4279)) ([@renovate](https://github.com/renovate)[bot]) ([cab32a2](https://github.com/setchy/atlassify/commit/cab32a2f39687d2bef8811646cb76f13b1934e85))
+* **deps:** update axios to v1.23.0 ([#4288](https://github.com/setchy/atlassify/issues/4288)) ([@renovate](https://github.com/renovate)[bot]) ([ef8ba05](https://github.com/setchy/atlassify/commit/ef8ba05c34983002dafc5b43380cc3eb49edc8ec))
+* **deps:** update electron-log to v5.5.0 ([#4289](https://github.com/setchy/atlassify/issues/4289)) ([@renovate](https://github.com/renovate)[bot]) ([8496a78](https://github.com/setchy/atlassify/commit/8496a786c6697ce3c1cc013a379dcc6991d8b5c3))
+* **deps:** update graphql to v17.2.0 ([#4297](https://github.com/setchy/atlassify/issues/4297)) ([@renovate](https://github.com/renovate)[bot]) ([fb08d26](https://github.com/setchy/atlassify/commit/fb08d267f30430cf25d356747d2c30666819512b))
+* **deps:** update i18next to v27.2.17 ([#4281](https://github.com/setchy/atlassify/issues/4281)) ([@renovate](https://github.com/renovate)[bot]) ([505f0f6](https://github.com/setchy/atlassify/commit/505f0f64ded32e6730311494c78c9710b3f6724c))
+* **deps:** update i18next-cli to v1.100.1 ([#4290](https://github.com/setchy/atlassify/issues/4290)) ([@renovate](https://github.com/renovate)[bot]) ([b0dcd84](https://github.com/setchy/atlassify/commit/b0dcd8438d4ac7c63be602a48bbf987fc0b9413b))
+* **deps:** update pnpm to v12.31.0 ([#4291](https://github.com/setchy/atlassify/issues/4291)) ([@renovate](https://github.com/renovate)[bot]) ([f9d8583](https://github.com/setchy/atlassify/commit/f9d8583a992f71dc09c6f4adb10f9a29ef1569dc))
+* **deps:** update react-i18next to v18.0.5 ([#4282](https://github.com/setchy/atlassify/issues/4282)) ([@renovate](https://github.com/renovate)[bot]) ([71bcfb5](https://github.com/setchy/atlassify/commit/71bcfb5b4826053f6b496d8cd72afd5fa2eaba89))
+* **deps:** update rimraf to v6.1.6 ([#4294](https://github.com/setchy/atlassify/issues/4294)) ([@renovate](https://github.com/renovate)[bot]) ([b504062](https://github.com/setchy/atlassify/commit/b504062691419e723b0bfc2f67cefab82cde4bdf))
+* **deps:** update vite to v8.4.6 ([#4283](https://github.com/setchy/atlassify/issues/4283)) ([@renovate](https://github.com/renovate)[bot]) ([5b345ac](https://github.com/setchy/atlassify/commit/5b345accd7bcc390a954726202e29ec6319304db))
+* **deps:** update vite-plugin-checker to v1.2.0 ([#4292](https://github.com/setchy/atlassify/issues/4292)) ([@renovate](https://github.com/renovate)[bot]) ([cfdb0f5](https://github.com/setchy/atlassify/commit/cfdb0f57a552946f5795edbec6256b7c1e5e9dcc))
+* **deps:** update vite-plus to v1.12.0 [security] ([#4268](https://github.com/setchy/atlassify/issues/4268)) ([@renovate](https://github.com/renovate)[bot]) ([b3d8898](https://github.com/setchy/atlassify/commit/b3d88982efae0320ed0e7e52a0701fed8472549e))
+* **deps:** update voidzero-dev/setup-vp action to v1.23.3 ([#4284](https://github.com/setchy/atlassify/issues/4284)) ([@renovate](https://github.com/renovate)[bot]) ([ad22365](https://github.com/setchy/atlassify/commit/ad22365d71d2a0ede1457ee4748367fdb6071290))
+* **deps:** update zizmorcore/zizmor-action action to v0.10.0 ([#4293](https://github.com/setchy/atlassify/issues/4293)) ([@renovate](https://github.com/renovate)[bot]) ([2013ec3](https://github.com/setchy/atlassify/commit/2013ec328b8467d34bf13c3cb23355736d5a5976))
+* **deps:** update zustand to v5.1.1 ([#4285](https://github.com/setchy/atlassify/issues/4285)) ([@renovate](https://github.com/renovate)[bot]) ([7f316ea](https://github.com/setchy/atlassify/commit/7f316ea3ae8bf52a48fb12b21de3732e3f1ad228))
+
 ## [3.17.6](https://github.com/setchy/atlassify/compare/v3.17.5...v3.17.6) (2026-12-22)
 
 
