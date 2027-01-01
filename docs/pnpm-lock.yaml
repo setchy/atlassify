@@ -199,10 +199,10 @@ importers:
         version: 4.3.5(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       accessible-astro-components:
         specifier: 5.9.1
-        version: 5.9.1(astro@7.5.3(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
+        version: 5.9.1(astro@7.5.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       astro:
-        specifier: 7.5.3
-        version: 7.5.3(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
+        specifier: 7.5.4
+        version: 7.5.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
       astro-icon:
         specifier: 1.2.0
         version: 1.2.0
@@ -1251,8 +1251,8 @@ packages:
     resolution: {integrity: sha512-0848V2WZuTPhqGSqLeZimLJZ5wmamMtWYzvA2kvg8s2DrUPZ3/nrTcHJWN0eJHt62jy7uvNxgTNiUJGIr7JNxg==}
     engines: {node: '>=22.12.0'}
 
-  astro@7.5.3:
-    resolution: {integrity: sha512-R1V4+xE3ktJz8q1Tq8237oboYMC28Fh38t0pUx/A7NycT7e+GiAqh77aKHD2NzmG89UqgXYXbAz/cN0JSsraaA==}
+  astro@7.5.4:
+    resolution: {integrity: sha512-q+je61ewsDfRQDfDWuK2SUetcvRPvmu93o8w89wuk7NePVxePsj9bthwViUsTmeLIdJ3rtBiPu8sAPdx/fGdaw==}
     engines: {node: '>=22.23.4', npm: '>=9.6.5', pnpm: '>=7.1.0'}
     hasBin: true
     peerDependencies:
@@ -3281,9 +3281,9 @@ snapshots:
 
   '@vscode/l10n@0.0.18': {}
 
-  accessible-astro-components@5.9.1(astro@7.5.3(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)):
+  accessible-astro-components@5.9.1(astro@7.5.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
-      astro: 7.5.3(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
+      astro: 7.5.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
 
   ajv-draft-04@1.0.0(ajv@8.20.0):
     optionalDependencies:
@@ -3321,7 +3321,7 @@ snapshots:
       '@iconify/types': 2.0.0
       '@iconify/utils': 3.1.8
 
-  astro@7.5.3(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1):
+  astro@7.5.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1):
     dependencies:
       '@astrojs/compiler-rs': 0.6.0
       '@astrojs/internal-helpers': 0.14.1
