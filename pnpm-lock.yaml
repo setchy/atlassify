@@ -286,11 +286,11 @@ importers:
         specifier: 2.6.12
         version: 2.6.12
       '@compiled/react':
-        specifier: 2.0.0
-        version: 2.0.0(react@19.3.1)
+        specifier: 2.1.1
+        version: 2.1.1(react@19.3.1)
       '@compiled/vite-plugin':
         specifier: 2.1.1
-        version: 2.1.1(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
+        version: 2.1.1(@compiled/react@2.1.1(react@19.3.1))(supports-color@11.0.0)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       '@discordapp/twemoji':
         specifier: 17.0.3
         version: 17.0.3
@@ -963,11 +963,6 @@ packages:
 
   '@compiled/react@1.0.2':
     resolution: {integrity: sha512-xGOChqGDvoJON+1QOgV4cYmy1W3oonJw43TQ7KR8TuPTlIAHuFBgfckmyMPG4WppF0FYem518LZknySU0uQhlg==}
-    peerDependencies:
-      react: '>=18.0.0'
-
-  '@compiled/react@2.0.0':
-    resolution: {integrity: sha512-dYLzz9K1tlDklC9/00c0b0HdyL3JPYyW42CwiPPrufS083ZKd6kgq6wfyh6M2VvsoVVQWl+e1Zag4qS+lO2yYA==}
     peerDependencies:
       react: '>=18.0.0'
 
@@ -5756,7 +5751,7 @@ snapshots:
       '@atlaskit/tooltip': 24.4.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/top-layer': 9.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       bind-event-listener: 3.0.0
       react: 19.3.1
     transitivePeerDependencies:
@@ -5777,7 +5772,7 @@ snapshots:
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
@@ -5790,7 +5785,7 @@ snapshots:
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
@@ -5806,7 +5801,7 @@ snapshots:
       '@atlaskit/theme': 28.2.7(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - react-dom
@@ -5834,7 +5829,7 @@ snapshots:
       '@atlaskit/tooltip': 24.4.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/visually-hidden': 4.4.0(react@19.3.1)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       '@emotion/react': 11.14.0(@types/react@19.3.4)(react@19.3.1)(supports-color@11.0.0)
       react: 19.3.1
     transitivePeerDependencies:
@@ -5851,7 +5846,7 @@ snapshots:
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - react-dom
@@ -5869,7 +5864,7 @@ snapshots:
     dependencies:
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - supports-color
@@ -5921,7 +5916,7 @@ snapshots:
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/visually-hidden': 4.4.0(react@19.3.1)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       final-form: 4.20.10
       final-form-focus: 1.1.2(final-form@4.20.10)
       lodash: 4.18.1
@@ -5937,7 +5932,7 @@ snapshots:
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
@@ -5959,7 +5954,7 @@ snapshots:
       '@atlaskit/tile': 5.0.0(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - supports-color
@@ -5978,7 +5973,7 @@ snapshots:
       '@atlaskit/theme': 28.2.7(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
@@ -6006,7 +6001,7 @@ snapshots:
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
@@ -6022,7 +6017,7 @@ snapshots:
       '@atlaskit/theme': 28.2.7(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - supports-color
@@ -6042,7 +6037,7 @@ snapshots:
       '@atlaskit/spinner': 20.4.5(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
@@ -6059,7 +6054,7 @@ snapshots:
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -6084,7 +6079,7 @@ snapshots:
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/top-layer': 9.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       bind-event-listener: 3.0.0
       raf-schd: 4.0.3
       react: 19.3.1
@@ -6104,7 +6099,7 @@ snapshots:
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       bind-event-listener: 3.0.0
       react: 19.3.1
     transitivePeerDependencies:
@@ -6133,7 +6128,7 @@ snapshots:
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/top-layer': 9.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       '@popperjs/core': 2.11.8
       bind-event-listener: 3.0.0
       react: 19.3.1
@@ -6156,7 +6151,7 @@ snapshots:
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/top-layer': 9.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       bind-event-listener: 3.0.0
       focus-trap: 2.4.6
       memoize-one: 6.0.0
@@ -6218,7 +6213,7 @@ snapshots:
       '@atlaskit/theme': 28.2.7(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - react-dom
@@ -6246,7 +6241,7 @@ snapshots:
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/top-layer': 9.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       '@floating-ui/dom': 1.8.1
       bind-event-listener: 3.0.0
       memoize-one: 6.0.0
@@ -6289,7 +6284,7 @@ snapshots:
       '@atlaskit/top-layer': 9.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/visually-hidden': 4.4.0(react@19.3.1)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       '@popperjs/core': 2.11.8
       bind-event-listener: 3.0.0
       react: 19.3.1
@@ -6307,7 +6302,7 @@ snapshots:
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - supports-color
@@ -6318,7 +6313,7 @@ snapshots:
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - supports-color
@@ -6367,7 +6362,7 @@ snapshots:
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
@@ -6381,7 +6376,7 @@ snapshots:
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - react-dom
@@ -6422,7 +6417,7 @@ snapshots:
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/visually-hidden': 4.4.0(react@19.3.1)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       bind-event-listener: 3.0.0
       react: 19.3.1
     transitivePeerDependencies:
@@ -6457,7 +6452,7 @@ snapshots:
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@atlaskit/top-layer': 9.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       bind-event-listener: 3.0.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -6474,7 +6469,7 @@ snapshots:
       '@atlaskit/react-compiler-gating': 0.2.7(react@19.3.1)
       '@atlaskit/tokens': 20.17.0(react@19.3.1)(supports-color@11.0.0)
       '@babel/runtime': 7.29.20
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       bind-event-listener: 3.0.0
       raf-schd: 4.0.3
       react: 19.3.1
@@ -6741,20 +6736,20 @@ snapshots:
 
   '@blazediff/core@1.10.0': {}
 
-  '@compiled/babel-plugin-strip-runtime@4.0.0(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)':
+  '@compiled/babel-plugin-strip-runtime@4.0.0(@compiled/react@2.1.1(react@19.3.1))(supports-color@11.0.0)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@11.0.0)
       '@babel/helper-plugin-utils': 7.29.17
       '@babel/template': 7.29.17
       '@babel/traverse': 7.29.20(supports-color@11.0.0)
       '@babel/types': 7.29.20
-      '@compiled/css': 4.0.0(@compiled/react@2.0.0(react@19.3.1))
+      '@compiled/css': 4.0.0(@compiled/react@2.1.1(react@19.3.1))
       '@compiled/utils': 0.14.0
     transitivePeerDependencies:
       - '@compiled/react'
       - supports-color
 
-  '@compiled/babel-plugin@4.0.0(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)':
+  '@compiled/babel-plugin@4.0.0(@compiled/react@2.1.1(react@19.3.1))(supports-color@11.0.0)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@11.0.0)
       '@babel/generator': 7.29.21
@@ -6765,17 +6760,17 @@ snapshots:
       '@babel/template': 7.29.17
       '@babel/traverse': 7.29.20(supports-color@11.0.0)
       '@babel/types': 7.29.20
-      '@compiled/css': 4.0.0(@compiled/react@2.0.0(react@19.3.1))
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/css': 4.0.0(@compiled/react@2.1.1(react@19.3.1))
+      '@compiled/react': 2.1.1(react@19.3.1)
       '@compiled/utils': 0.14.0
       '@emotion/is-prop-valid': 1.4.0
       resolve: 1.22.14
     transitivePeerDependencies:
       - supports-color
 
-  '@compiled/css@4.0.0(@compiled/react@2.0.0(react@19.3.1))':
+  '@compiled/css@4.0.0(@compiled/react@2.1.1(react@19.3.1))':
     dependencies:
-      '@compiled/react': 2.0.0(react@19.3.1)
+      '@compiled/react': 2.1.1(react@19.3.1)
       '@compiled/utils': 0.14.0
       autoprefixer: 10.7.1(postcss@8.5.35)
       cssnano-preset-default: 5.2.14(postcss@8.5.35)
@@ -6790,11 +6785,6 @@ snapshots:
       csstype: 3.2.4
       react: 19.3.1
 
-  '@compiled/react@2.0.0(react@19.3.1)':
-    dependencies:
-      csstype: 3.2.4
-      react: 19.3.1
-
   '@compiled/react@2.1.1(react@19.3.1)':
     dependencies:
       csstype: 3.2.4
@@ -6805,13 +6795,13 @@ snapshots:
       convert-source-map: 2.0.0
       source-map: 0.7.6
 
-  '@compiled/vite-plugin@2.1.1(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))':
+  '@compiled/vite-plugin@2.1.1(@compiled/react@2.1.1(react@19.3.1))(supports-color@11.0.0)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@babel/core': 7.29.21(supports-color@11.0.0)
       '@babel/parser': 7.29.21
-      '@compiled/babel-plugin': 4.0.0(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)
-      '@compiled/babel-plugin-strip-runtime': 4.0.0(@compiled/react@2.0.0(react@19.3.1))(supports-color@11.0.0)
-      '@compiled/css': 4.0.0(@compiled/react@2.0.0(react@19.3.1))
+      '@compiled/babel-plugin': 4.0.0(@compiled/react@2.1.1(react@19.3.1))(supports-color@11.0.0)
+      '@compiled/babel-plugin-strip-runtime': 4.0.0(@compiled/react@2.1.1(react@19.3.1))(supports-color@11.0.0)
+      '@compiled/css': 4.0.0(@compiled/react@2.1.1(react@19.3.1))
       '@compiled/utils': 0.14.0
       enhanced-resolve: 5.27.3
       vite: 8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
