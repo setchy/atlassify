@@ -14,7 +14,7 @@ export const APPLICATION = {
 
   REPO_SLUG: 'setchy/atlassify',
 
-  DEFAULT_KEYBOARD_SHORTCUT: 'CommandOrControl+Shift+G',
+  DEFAULT_KEYBOARD_SHORTCUT: 'CommandOrControl+Shift+Alt+A',
 
   NOTIFICATION_SOUND: 'notification.wav',
 
