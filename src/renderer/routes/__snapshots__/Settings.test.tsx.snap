@@ -421,7 +421,7 @@ exports[`renderer/routes/Settings.tsx > should render itself & its children 1`] 
             </div>
           </div>
           <label
-            class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
+            class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _66dk1aqe _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
           >
             <input
               checked=""
@@ -473,7 +473,7 @@ exports[`renderer/routes/Settings.tsx > should render itself & its children 1`] 
             Notifications
           </h4>
           <label
-            class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
+            class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _66dk1aqe _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
           >
             <input
               checked=""
@@ -519,7 +519,7 @@ exports[`renderer/routes/Settings.tsx > should render itself & its children 1`] 
             class="css-xxi07b"
           >
             <label
-              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwn187o _f0gr187o _1c53glyw _1e9d1j28 _syaz1gmx _80om13gf _ljcgdfik _1vj5187o _dh4g187o _cz1u187o _jom5wc43 _1s0718qt _106f18qt _zulp1nu5 _yv0ey09t _q29q187o"
+              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwn187o _f0gr187o _1c53glyw _1e9d1j28 _syaz1gmx _80om13gf _ljcgdfik _66dk1aqe _1vj5187o _dh4g187o _cz1u187o _jom5wc43 _1s0718qt _106f18qt _zulp1nu5 _yv0ey09t _q29q187o"
               data-disabled="true"
             >
               <input
@@ -607,7 +607,7 @@ exports[`renderer/routes/Settings.tsx > should render itself & its children 1`] 
             class="css-xxi07b"
           >
             <label
-              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwn1j9a _f0grrsbi _1c53glyw _1e9d1j28 _syazi7uo _80om73ad _ljcgdfik _1vj5l4ek _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t"
+              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwn1j9a _f0grrsbi _1c53glyw _1e9d1j28 _syazi7uo _80om73ad _ljcgdfik _66dk1aqe _1vj5l4ek _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t"
             >
               <input
                 class="_19itglyw _nd5lfibj _12ji1r31 _1qu2glyw _12y31o36 _1bsb1osq _4t3i1osq _r06hglyw _6rthze3t _1pfhze3t _12l2ze3t _ahbqze3t _tzy4idpf"
@@ -702,7 +702,7 @@ exports[`renderer/routes/Settings.tsx > should render itself & its children 1`] 
             class="css-xxi07b"
           >
             <label
-              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
+              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _66dk1aqe _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
             >
               <input
                 checked=""
@@ -1083,7 +1083,7 @@ exports[`renderer/routes/Settings.tsx > should render itself & its children 1`] 
             class="_1e0c1txw _vchhusvi _gy1pu2gc _1p57u2gc _4cvrv2br _2lx2vrvc"
           >
             <label
-              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
+              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _66dk1aqe _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
             >
               <input
                 checked=""
@@ -1176,7 +1176,7 @@ exports[`renderer/routes/Settings.tsx > should render itself & its children 1`] 
             class="_1e0c1txw _vchhusvi _gy1pu2gc _1p57u2gc _4cvrv2br _2lx2vrvc"
           >
             <label
-              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
+              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _66dk1aqe _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
             >
               <input
                 checked=""
@@ -1269,7 +1269,7 @@ exports[`renderer/routes/Settings.tsx > should render itself & its children 1`] 
             class="_1e0c1txw _vchhusvi _gy1pu2gc _1p57u2gc _4cvr1h6o _2lx2vrvc"
           >
             <label
-              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
+              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _66dk1aqe _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
             >
               <input
                 checked=""
@@ -1467,7 +1467,7 @@ exports[`renderer/routes/Settings.tsx > should render itself & its children 1`] 
             class="_1e0c1txw _vchhusvi _gy1pu2gc _1p57u2gc _4cvrv2br _2lx2vrvc"
           >
             <label
-              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwn1j9a _f0grrsbi _1c53glyw _1e9d1j28 _syazi7uo _80om73ad _ljcgdfik _1vj5l4ek _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t"
+              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwn1j9a _f0grrsbi _1c53glyw _1e9d1j28 _syazi7uo _80om73ad _ljcgdfik _66dk1aqe _1vj5l4ek _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t"
             >
               <input
                 class="_19itglyw _nd5lfibj _12ji1r31 _1qu2glyw _12y31o36 _1bsb1osq _4t3i1osq _r06hglyw _6rthze3t _1pfhze3t _12l2ze3t _ahbqze3t _tzy4idpf"
@@ -1553,7 +1553,7 @@ exports[`renderer/routes/Settings.tsx > should render itself & its children 1`] 
             class="_1e0c1txw _vchhusvi _gy1pu2gc _1p57u2gc _4cvrv2br _2lx2vrvc"
           >
             <label
-              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
+              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _66dk1aqe _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
             >
               <input
                 checked=""
@@ -1646,7 +1646,7 @@ exports[`renderer/routes/Settings.tsx > should render itself & its children 1`] 
             class="_1e0c1txw _vchhusvi _gy1pu2gc _1p57u2gc _4cvrv2br _2lx2vrvc"
           >
             <label
-              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
+              class="_11c8fhey _1e0c11p5 _1ejihkll _umai184x _1qwnjmqp _f0grjmqp _1c53glyw _1e9d5w2r _syazi7uo _80om73ad _ljcgdfik _66dk1aqe _1vj51q28 _dh4gr01l _cz1u1l7x _jom5wc43 _1s071onz _106f1onz _zulp1nu5 _yv0ey09t _q29q1q28 _zoo95w2r"
             >
               <input
                 checked=""
